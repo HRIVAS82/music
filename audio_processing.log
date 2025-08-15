@@ -1,0 +1,1416 @@
+2025-08-14 00:28:40,618 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 00:28:40,618 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 00:28:40,618 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 00:28:40,618 - INFO - Encontrados 12 archivos de audio para procesar
+2025-08-14 00:28:40,618 - INFO - 
+--- Procesando archivo 1/12 ---
+2025-08-14 00:28:40,618 - INFO - Procesando: MIX LA LLAMADA DE MI EX - SENTIMIENTO TROPICAL 2022 (1).mp3
+2025-08-14 00:28:40,619 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:28:40,619 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/MIX LA LLAMADA DE MI EX - SENTIMIENTO TROPICAL 2022 (1).mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:28:40,619 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:28:40,619 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:28:40,619 - DEBUG - Running in CPU mode
+2025-08-14 00:28:40,619 - DEBUG - Reading model settings...
+2025-08-14 00:28:40,635 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:28:40,636 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:28:40,636 - DEBUG - Loading model...
+2025-08-14 00:28:40,693 - INFO - Running inference...
+2025-08-14 00:28:41,219 - INFO - Demixing...
+2025-08-14 00:33:22,556 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.2656251192092896
+2025-08-14 00:33:22,556 - DEBUG - The result was normalized.
+2025-08-14 00:33:26,594 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 00:33:26,594 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.1227238178253174
+2025-08-14 00:33:26,594 - DEBUG - The result was normalized.
+2025-08-14 00:33:26,626 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 00:33:26,647 - DEBUG - Normalization Set True: Mixture - Max:1.095340371131897
+2025-08-14 00:33:26,672 - INFO - Saving Instrumental stem...
+2025-08-14 00:33:26,923 - INFO - Saving Vocals stem...
+2025-08-14 00:33:27,216 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/MIX LA LLAMADA DE MI EX - SENTIMIENTO TROPICAL 2022 (1)_instrumental.wav
+2025-08-14 00:33:27,239 - INFO - ✓ Archivo movido a backup: MIX LA LLAMADA DE MI EX - SENTIMIENTO TROPICAL 2022 (1).mp3
+2025-08-14 00:33:27,239 - INFO - 
+--- Procesando archivo 2/12 ---
+2025-08-14 00:33:27,239 - INFO - Procesando: Mi niña bonita - Corazón Sensual  San Valentin 2020.mp3
+2025-08-14 00:33:27,239 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:33:27,239 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/Mi niña bonita - Corazón Sensual  San Valentin 2020.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:33:27,239 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:33:27,239 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:33:27,240 - DEBUG - Running in CPU mode
+2025-08-14 00:33:27,240 - DEBUG - Reading model settings...
+2025-08-14 00:33:27,258 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:33:27,259 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:33:27,259 - DEBUG - Loading model...
+2025-08-14 00:33:27,302 - INFO - Running inference...
+2025-08-14 00:33:27,479 - INFO - Demixing...
+2025-08-14 00:42:40,832 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 00:42:40,832 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 00:42:40,832 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 00:42:40,833 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 00:42:40,833 - INFO - ✓ Todos los archivos ya tienen nombres normalizados
+2025-08-14 00:44:27,091 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 00:44:27,091 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 00:44:27,091 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 00:44:27,091 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 00:44:27,092 - INFO - 📝 Renombrado: 'golPes En El corazon.mp3' → 'golpes_en_el_corazon.mp3'
+2025-08-14 00:44:27,092 - INFO - 📝 Renombrado: 'Venganza.mp3' → 'venganza_1.mp3'
+2025-08-14 00:44:27,092 - INFO - ✓ Se renombraron 2 archivos
+2025-08-14 00:44:27,092 - INFO -   • golPes En El corazon.mp3 → golpes_en_el_corazon.mp3
+2025-08-14 00:44:27,092 - INFO -   • Venganza.mp3 → venganza_1.mp3
+2025-08-14 00:44:27,092 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 00:44:27,092 - INFO - Encontrados 2 archivos de audio para procesar
+2025-08-14 00:44:27,092 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 00:44:27,092 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 00:44:27,092 - INFO - 
+--- Procesando archivo 1/2 ---
+2025-08-14 00:44:27,093 - INFO - Procesando: venganza_1.mp3
+2025-08-14 00:44:27,093 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:44:27,093 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/venganza_1.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:44:27,093 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:44:27,094 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:44:27,094 - DEBUG - Running in CPU mode
+2025-08-14 00:44:27,094 - DEBUG - Reading model settings...
+2025-08-14 00:44:27,109 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:44:27,110 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:44:27,110 - DEBUG - Loading model...
+2025-08-14 00:44:27,148 - INFO - Running inference...
+2025-08-14 00:44:27,468 - INFO - Demixing...
+2025-08-14 00:44:59,735 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 00:44:59,735 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 00:44:59,735 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 00:44:59,735 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 00:44:59,735 - INFO - 📝 Renombrado: 'golpes_En_el_corazon.mp3' → 'golpes_en_el_corazon_1.mp3'
+2025-08-14 00:44:59,735 - INFO - ✓ Se renombraron 1 archivos
+2025-08-14 00:44:59,735 - INFO -   • golpes_En_el_corazon.mp3 → golpes_en_el_corazon_1.mp3
+2025-08-14 00:44:59,736 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 00:44:59,736 - INFO - Encontrados 2 archivos de audio para procesar
+2025-08-14 00:44:59,736 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 00:44:59,736 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 00:44:59,736 - INFO - 
+--- Procesando archivo 1/2 ---
+2025-08-14 00:44:59,736 - INFO - Procesando: golpes_en_el_corazon_1.mp3
+2025-08-14 00:44:59,737 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:44:59,737 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/golpes_en_el_corazon_1.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:44:59,737 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:44:59,737 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:44:59,737 - DEBUG - Running in CPU mode
+2025-08-14 00:44:59,737 - DEBUG - Reading model settings...
+2025-08-14 00:44:59,752 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:44:59,754 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:44:59,754 - DEBUG - Loading model...
+2025-08-14 00:44:59,790 - INFO - Running inference...
+2025-08-14 00:45:00,050 - INFO - Demixing...
+2025-08-14 00:46:54,483 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 00:46:54,483 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 00:46:54,483 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 00:46:54,483 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 00:46:54,484 - WARNING - ⚠️  Ya existe 'venganza.mp3', saltando renombrado de 'VengAnza.mp3'
+2025-08-14 00:46:54,484 - INFO - 📝 Renombrado: 'golPes en El_corazon.mp3' → 'golpes_en_el_corazon.mp3'
+2025-08-14 00:46:54,484 - INFO - ✓ Se renombraron 1 archivos
+2025-08-14 00:46:54,484 - INFO -   • golPes en El_corazon.mp3 → golpes_en_el_corazon.mp3
+2025-08-14 00:46:54,484 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 00:46:54,484 - INFO - Encontrados 2 archivos de audio para procesar
+2025-08-14 00:46:54,484 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 00:46:54,484 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 00:46:54,484 - INFO - 
+--- Procesando archivo 1/2 ---
+2025-08-14 00:46:54,485 - INFO - Procesando: golpes_en_el_corazon.mp3
+2025-08-14 00:46:54,485 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:46:54,485 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/golpes_en_el_corazon.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:46:54,485 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:46:54,485 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:46:54,485 - DEBUG - Running in CPU mode
+2025-08-14 00:46:54,485 - DEBUG - Reading model settings...
+2025-08-14 00:46:54,501 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:46:54,502 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:46:54,502 - DEBUG - Loading model...
+2025-08-14 00:46:54,539 - INFO - Running inference...
+2025-08-14 00:46:54,792 - INFO - Demixing...
+2025-08-14 00:49:06,310 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.3376243114471436
+2025-08-14 00:49:06,310 - DEBUG - The result was normalized.
+2025-08-14 00:49:08,190 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 00:49:08,190 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.1559605598449707
+2025-08-14 00:49:08,190 - DEBUG - The result was normalized.
+2025-08-14 00:49:08,203 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 00:49:08,212 - DEBUG - Normalization Set True: Mixture - Max:1.1277663707733154
+2025-08-14 00:49:08,223 - INFO - Saving Instrumental stem...
+2025-08-14 00:49:08,339 - INFO - Saving Vocals stem...
+2025-08-14 00:49:08,484 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/golpes_en_el_corazon_instrumental.wav
+2025-08-14 00:49:08,494 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/golpes_en_el_corazon_vocals.wav
+2025-08-14 00:49:08,494 - INFO - ✓ Separación completada exitosamente para: golpes_en_el_corazon.mp3
+2025-08-14 00:49:08,525 - INFO - ✓ Archivo movido a backup: golpes_en_el_corazon.mp3
+2025-08-14 00:49:08,525 - INFO - 
+--- Procesando archivo 2/2 ---
+2025-08-14 00:49:08,526 - INFO - Procesando: VengAnza.mp3
+2025-08-14 00:49:08,526 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:49:08,526 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/VengAnza.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:49:08,526 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:49:08,526 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:49:08,526 - DEBUG - Running in CPU mode
+2025-08-14 00:49:08,526 - DEBUG - Reading model settings...
+2025-08-14 00:49:08,544 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:49:08,544 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:49:08,545 - DEBUG - Loading model...
+2025-08-14 00:49:08,588 - INFO - Running inference...
+2025-08-14 00:49:08,711 - INFO - Demixing...
+2025-08-14 00:51:06,379 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8699873685836792
+2025-08-14 00:51:07,918 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8917370438575745
+2025-08-14 00:51:07,924 - DEBUG - Normalization Set True: Primary source - Max:0.8917370438575745
+2025-08-14 00:51:07,931 - DEBUG - Normalization Set True: Mixture - Max:0.8833535313606262
+2025-08-14 00:51:07,939 - INFO - Saving Instrumental stem...
+2025-08-14 00:51:08,035 - INFO - Saving Vocals stem...
+2025-08-14 00:51:08,159 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/VengAnza_instrumental.wav
+2025-08-14 00:51:08,166 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/VengAnza_vocals.wav
+2025-08-14 00:51:08,166 - INFO - ✓ Separación completada exitosamente para: VengAnza.mp3
+2025-08-14 00:51:08,194 - INFO - ✓ Archivo movido a backup: VengAnza.mp3
+2025-08-14 00:51:08,194 - INFO - 
+=== RESUMEN FINAL ===
+2025-08-14 00:51:08,194 - INFO - Total de archivos: 2
+2025-08-14 00:51:08,194 - INFO - Procesados exitosamente: 2
+2025-08-14 00:51:08,194 - INFO - Errores: 0
+2025-08-14 00:51:08,194 - INFO - 
+=== PROCESAMIENTO COMPLETADO ===
+2025-08-14 00:53:30,250 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 00:53:30,251 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 00:53:30,251 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 00:53:30,251 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 00:53:30,251 - WARNING - ⚠️  Ya existe 'venganza.mp3', saltando renombrado de 'VengAnza.mp3'
+2025-08-14 00:53:30,251 - INFO - ✓ Todos los archivos ya tienen nombres normalizados
+2025-08-14 00:53:30,251 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 00:53:30,251 - INFO - Encontrados 2 archivos de audio para procesar
+2025-08-14 00:53:30,251 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 00:53:30,251 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 00:53:30,251 - INFO - 
+--- Procesando archivo 1/2 ---
+2025-08-14 00:53:30,252 - INFO - Procesando: golpes_en_el_corazon.mp3
+2025-08-14 00:53:30,252 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:53:30,252 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/golpes_en_el_corazon.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:53:30,252 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:53:30,252 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:53:30,252 - DEBUG - Running in CPU mode
+2025-08-14 00:53:30,252 - DEBUG - Reading model settings...
+2025-08-14 00:53:30,286 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:53:30,289 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:53:30,289 - DEBUG - Loading model...
+2025-08-14 00:53:30,366 - INFO - Running inference...
+2025-08-14 00:53:30,759 - INFO - Demixing...
+2025-08-14 00:54:00,461 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 00:54:00,461 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 00:54:00,461 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 00:54:00,461 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 00:54:00,462 - INFO - 📝 Renombrado: 'golpeS en El corazon.mp3' → 'golpes_en_el_corazon.mp3'
+2025-08-14 00:54:00,462 - WARNING - ⚠️  Ya existe 'venganza.mp3', saltando renombrado de 'VengAnzA.mp3'
+2025-08-14 00:54:00,462 - INFO - ✓ Se renombraron 1 archivos
+2025-08-14 00:54:00,462 - INFO -   • golpeS en El corazon.mp3 → golpes_en_el_corazon.mp3
+2025-08-14 00:54:00,462 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 00:54:00,462 - INFO - Encontrados 2 archivos de audio para procesar
+2025-08-14 00:54:00,462 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 00:54:00,462 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 00:54:00,462 - INFO - 
+--- Procesando archivo 1/2 ---
+2025-08-14 00:54:00,463 - INFO - Procesando: golpes_en_el_corazon.mp3
+2025-08-14 00:54:00,463 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:54:00,463 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/golpes_en_el_corazon.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:54:00,463 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:54:00,463 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:54:00,463 - DEBUG - Running in CPU mode
+2025-08-14 00:54:00,463 - DEBUG - Reading model settings...
+2025-08-14 00:54:00,478 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:54:00,479 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:54:00,480 - DEBUG - Loading model...
+2025-08-14 00:54:00,517 - INFO - Running inference...
+2025-08-14 00:54:00,773 - INFO - Demixing...
+2025-08-14 00:56:09,589 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.3376243114471436
+2025-08-14 00:56:09,590 - DEBUG - The result was normalized.
+2025-08-14 00:56:11,460 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 00:56:11,460 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.1559605598449707
+2025-08-14 00:56:11,460 - DEBUG - The result was normalized.
+2025-08-14 00:56:11,473 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 00:56:11,482 - DEBUG - Normalization Set True: Mixture - Max:1.1277663707733154
+2025-08-14 00:56:11,492 - INFO - Saving Instrumental stem...
+2025-08-14 00:56:11,607 - INFO - Saving Vocals stem...
+2025-08-14 00:56:11,752 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/golpes_en_el_corazon_instrumental.wav
+2025-08-14 00:56:11,763 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/golpes_en_el_corazon_vocals.wav
+2025-08-14 00:56:11,763 - INFO - ✓ Separación completada exitosamente para: golpes_en_el_corazon.mp3
+2025-08-14 00:56:11,792 - INFO - ✓ Archivo movido a backup: golpes_en_el_corazon.mp3
+2025-08-14 00:56:11,793 - INFO - 
+--- Procesando archivo 2/2 ---
+2025-08-14 00:56:11,793 - INFO - Procesando: VengAnzA.mp3
+2025-08-14 00:56:11,794 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:56:11,794 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/VengAnzA.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:56:11,794 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:56:11,794 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:56:11,794 - DEBUG - Running in CPU mode
+2025-08-14 00:56:11,794 - DEBUG - Reading model settings...
+2025-08-14 00:56:11,812 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:56:11,812 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:56:11,813 - DEBUG - Loading model...
+2025-08-14 00:56:11,855 - INFO - Running inference...
+2025-08-14 00:56:11,976 - INFO - Demixing...
+2025-08-14 00:58:04,710 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8699873685836792
+2025-08-14 00:58:06,259 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8917370438575745
+2025-08-14 00:58:06,265 - DEBUG - Normalization Set True: Primary source - Max:0.8917370438575745
+2025-08-14 00:58:06,272 - DEBUG - Normalization Set True: Mixture - Max:0.8833535313606262
+2025-08-14 00:58:06,280 - INFO - Saving Instrumental stem...
+2025-08-14 00:58:06,381 - INFO - Saving Vocals stem...
+2025-08-14 00:58:06,538 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/VengAnzA_instrumental.wav
+2025-08-14 00:58:06,555 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/VengAnzA_vocals.wav
+2025-08-14 00:58:06,555 - INFO - ✓ Separación completada exitosamente para: VengAnzA.mp3
+2025-08-14 00:58:06,584 - INFO - ✓ Archivo movido a backup: VengAnzA.mp3
+2025-08-14 00:58:06,584 - INFO - 
+=== RESUMEN FINAL ===
+2025-08-14 00:58:06,584 - INFO - Total de archivos: 2
+2025-08-14 00:58:06,584 - INFO - Procesados exitosamente: 2
+2025-08-14 00:58:06,584 - INFO - Errores: 0
+2025-08-14 00:58:06,584 - INFO - 
+=== PROCESAMIENTO COMPLETADO ===
+2025-08-14 00:59:38,733 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 00:59:38,733 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 00:59:38,733 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 00:59:38,733 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 00:59:38,733 - WARNING - ⚠️  Ya existe 'venganza.mp3', saltando renombrado de 'VengAnzA.mp3'
+2025-08-14 00:59:38,734 - INFO - 📝 Renombrado: 'golPes En_ El_corazoN.mp3' → 'golpes_en__el_corazon.mp3'
+2025-08-14 00:59:38,734 - INFO - ✓ Se renombraron 1 archivos
+2025-08-14 00:59:38,734 - INFO -   • golPes En_ El_corazoN.mp3 → golpes_en__el_corazon.mp3
+2025-08-14 00:59:38,734 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 00:59:38,734 - INFO - Encontrados 2 archivos de audio para procesar
+2025-08-14 00:59:38,734 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 00:59:38,734 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 00:59:38,734 - INFO - 
+--- Procesando archivo 1/2 ---
+2025-08-14 00:59:38,735 - INFO - Procesando: VengAnzA.mp3
+2025-08-14 00:59:38,735 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 00:59:38,735 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/VengAnzA.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 00:59:38,735 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 00:59:38,735 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 00:59:38,735 - DEBUG - Running in CPU mode
+2025-08-14 00:59:38,735 - DEBUG - Reading model settings...
+2025-08-14 00:59:38,753 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 00:59:38,754 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 00:59:38,755 - DEBUG - Loading model...
+2025-08-14 00:59:38,796 - INFO - Running inference...
+2025-08-14 00:59:39,179 - INFO - Demixing...
+2025-08-14 01:01:28,806 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8699873685836792
+2025-08-14 01:01:30,348 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8917370438575745
+2025-08-14 01:01:30,354 - DEBUG - Normalization Set True: Primary source - Max:0.8917370438575745
+2025-08-14 01:01:30,361 - DEBUG - Normalization Set True: Mixture - Max:0.8833535313606262
+2025-08-14 01:01:30,369 - INFO - Saving Instrumental stem...
+2025-08-14 01:01:30,466 - INFO - Saving Vocals stem...
+2025-08-14 01:01:30,591 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/VengAnzA_instrumental.wav
+2025-08-14 01:01:30,602 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/VengAnzA_vocals.wav
+2025-08-14 01:01:30,602 - INFO - ✓ Separación completada exitosamente para: VengAnzA.mp3
+2025-08-14 01:01:30,630 - INFO - ✓ Archivo movido a backup: VengAnzA.mp3
+2025-08-14 01:01:30,630 - INFO - 
+--- Procesando archivo 2/2 ---
+2025-08-14 01:01:30,630 - INFO - Procesando: golpes_en__el_corazon.mp3
+2025-08-14 01:01:30,631 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:01:30,631 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/golpes_en__el_corazon.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:01:30,631 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:01:30,631 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:01:30,631 - DEBUG - Running in CPU mode
+2025-08-14 01:01:30,631 - DEBUG - Reading model settings...
+2025-08-14 01:01:30,649 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:01:30,649 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:01:30,649 - DEBUG - Loading model...
+2025-08-14 01:01:30,693 - INFO - Running inference...
+2025-08-14 01:01:30,831 - INFO - Demixing...
+2025-08-14 01:04:22,721 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 01:04:22,722 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 01:04:22,722 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 01:04:22,722 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 01:04:22,723 - INFO - 📝 Renombrado: 'MIX LA LLAMADA DE MI EX - SENTIMIENTO TROPICAL 2022 (1).mp3' → 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3'
+2025-08-14 01:04:22,723 - INFO - 📝 Renombrado: 'Mi niña bonita - Corazón Sensual  San Valentin 2020.mp3' → 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3'
+2025-08-14 01:04:22,723 - WARNING - ⚠️  Ya existe 'tu_nombre_la_unica_tropical.mp3', saltando renombrado de 'TU_NOMBRE_LA_UNICA_TROPICAL.mp3'
+2025-08-14 01:04:22,723 - WARNING - ⚠️  Ya existe 'venganza.mp3', saltando renombrado de 'VengAnzA.mp3'
+2025-08-14 01:04:22,723 - WARNING - ⚠️  Ya existe 'tarde_en_tu_vida.mp3', saltando renombrado de 'Tarde_En_Tu_Vida.mp3'
+2025-08-14 01:04:22,724 - INFO - 📝 Renombrado: 'El Delincuente.mp3' → 'el_delincuente.mp3'
+2025-08-14 01:04:22,724 - WARNING - ⚠️  Ya existe 'inolvidable.mp3', saltando renombrado de 'Inolvidable.mp3'
+2025-08-14 01:04:22,724 - INFO - 📝 Renombrado: 'HILTON SILVA - QUE SERA DE MI.mp3' → 'hilton_silva_-_que_sera_de_mi.mp3'
+2025-08-14 01:04:22,724 - INFO - ✓ Se renombraron 4 archivos
+2025-08-14 01:04:22,724 - INFO -   • MIX LA LLAMADA DE MI EX - SENTIMIENTO TROPICAL 2022 (1).mp3 → mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3
+2025-08-14 01:04:22,724 - INFO -   • Mi niña bonita - Corazón Sensual  San Valentin 2020.mp3 → mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3
+2025-08-14 01:04:22,724 - INFO -   • El Delincuente.mp3 → el_delincuente.mp3
+2025-08-14 01:04:22,724 - INFO -   • HILTON SILVA - QUE SERA DE MI.mp3 → hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:04:22,724 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 01:04:22,724 - INFO - Encontrados 12 archivos de audio para procesar
+2025-08-14 01:04:22,724 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 01:04:22,724 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 01:04:22,724 - INFO - 
+--- Procesando archivo 1/12 ---
+2025-08-14 01:04:22,725 - INFO - Procesando: hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:04:22,726 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:04:22,726 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/hilton_silva_-_que_sera_de_mi.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:04:22,726 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:04:22,726 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:04:22,726 - DEBUG - Running in CPU mode
+2025-08-14 01:04:22,726 - DEBUG - Reading model settings...
+2025-08-14 01:04:22,743 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:04:22,745 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:04:22,745 - DEBUG - Loading model...
+2025-08-14 01:04:22,788 - INFO - Running inference...
+2025-08-14 01:04:23,162 - INFO - Demixing...
+2025-08-14 01:06:21,824 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 01:06:21,824 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 01:06:21,824 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 01:06:21,824 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 01:06:21,824 - WARNING - ⚠️  Ya existe 'tu_nombre_la_unica_tropical.mp3', saltando renombrado de 'TU_NOMBRE_LA_UNICA_TROPICAL.mp3'
+2025-08-14 01:06:21,824 - WARNING - ⚠️  Ya existe 'venganza.mp3', saltando renombrado de 'VengAnzA.mp3'
+2025-08-14 01:06:21,824 - WARNING - ⚠️  Ya existe 'tarde_en_tu_vida.mp3', saltando renombrado de 'Tarde_En_Tu_Vida.mp3'
+2025-08-14 01:06:21,824 - WARNING - ⚠️  Ya existe 'inolvidable.mp3', saltando renombrado de 'Inolvidable.mp3'
+2025-08-14 01:06:21,824 - INFO - ✓ Todos los archivos ya tienen nombres normalizados
+2025-08-14 01:06:21,825 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 01:06:21,825 - INFO - Encontrados 12 archivos de audio para procesar
+2025-08-14 01:06:21,825 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 01:06:21,825 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 01:06:21,825 - INFO - 
+--- Procesando archivo 1/12 ---
+2025-08-14 01:06:21,825 - INFO - Procesando: hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:06:21,826 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:06:21,826 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/hilton_silva_-_que_sera_de_mi.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:06:21,826 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:06:21,826 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:06:21,826 - DEBUG - Running in CPU mode
+2025-08-14 01:06:21,826 - DEBUG - Reading model settings...
+2025-08-14 01:06:21,840 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:06:21,841 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:06:21,841 - DEBUG - Loading model...
+2025-08-14 01:06:21,876 - INFO - Running inference...
+2025-08-14 01:06:22,120 - INFO - Demixing...
+2025-08-14 01:07:55,416 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 01:07:55,416 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 01:07:55,416 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 01:07:55,416 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 01:07:55,416 - INFO - 📝 Renombrado: 'hilton_silva_-_que_sera_de_mi.mp3' → 'hilton_silva_-_que_sera_de_mi.mp3'
+2025-08-14 01:07:55,416 - INFO - 📝 Renombrado: 'el_delincuente.mp3' → 'el_delincuente.mp3'
+2025-08-14 01:07:55,416 - WARNING - ⚠️  Ya existe 'tu_nombre_la_unica_tropical.mp3', saltando renombrado de 'TU_NOMBRE_LA_UNICA_TROPICAL.mp3'
+2025-08-14 01:07:55,417 - INFO - 📝 Renombrado: 'mi_historia_entre_tus_dedos.mp3' → 'mi_historia_entre_tus_dedos.mp3'
+2025-08-14 01:07:55,417 - WARNING - ⚠️  Ya existe 'venganza.mp3', saltando renombrado de 'VengAnzA.mp3'
+2025-08-14 01:07:55,417 - INFO - 📝 Renombrado: 'parranda12.mp3' → 'parranda12.mp3'
+2025-08-14 01:07:55,417 - INFO - 📝 Renombrado: 'golpes_en__el_corazon.mp3' → 'golpes_en__el_corazon.mp3'
+2025-08-14 01:07:55,417 - WARNING - ⚠️  Ya existe 'tarde_en_tu_vida.mp3', saltando renombrado de 'Tarde_En_Tu_Vida.mp3'
+2025-08-14 01:07:55,417 - INFO - 📝 Renombrado: 'mix_la_cadena_se_rompio.mp3' → 'mix_la_cadena_se_rompio.mp3'
+2025-08-14 01:07:55,418 - INFO - 📝 Renombrado: 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3' → 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3'
+2025-08-14 01:07:55,418 - WARNING - ⚠️  Ya existe 'inolvidable.mp3', saltando renombrado de 'Inolvidable.mp3'
+2025-08-14 01:07:55,418 - INFO - 📝 Renombrado: 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3' → 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3'
+2025-08-14 01:07:55,418 - INFO - ✓ Se renombraron 8 archivos
+2025-08-14 01:07:55,418 - INFO -   • hilton_silva_-_que_sera_de_mi.mp3 → hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:07:55,418 - INFO -   • el_delincuente.mp3 → el_delincuente.mp3
+2025-08-14 01:07:55,418 - INFO -   • mi_historia_entre_tus_dedos.mp3 → mi_historia_entre_tus_dedos.mp3
+2025-08-14 01:07:55,418 - INFO -   • parranda12.mp3 → parranda12.mp3
+2025-08-14 01:07:55,418 - INFO -   • golpes_en__el_corazon.mp3 → golpes_en__el_corazon.mp3
+2025-08-14 01:07:55,418 - INFO -   • mix_la_cadena_se_rompio.mp3 → mix_la_cadena_se_rompio.mp3
+2025-08-14 01:07:55,418 - INFO -   • mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3 → mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3
+2025-08-14 01:07:55,418 - INFO -   • mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3 → mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3
+2025-08-14 01:07:55,418 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 01:07:55,418 - INFO - Encontrados 12 archivos de audio para procesar
+2025-08-14 01:07:55,418 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 01:07:55,418 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 01:07:55,419 - INFO - 
+--- Procesando archivo 1/12 ---
+2025-08-14 01:07:55,420 - INFO - Procesando: hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:07:55,420 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:07:55,420 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/hilton_silva_-_que_sera_de_mi.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:07:55,420 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:07:55,420 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:07:55,420 - DEBUG - Running in CPU mode
+2025-08-14 01:07:55,420 - DEBUG - Reading model settings...
+2025-08-14 01:07:55,435 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:07:55,436 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:07:55,436 - DEBUG - Loading model...
+2025-08-14 01:07:55,472 - INFO - Running inference...
+2025-08-14 01:07:55,710 - INFO - Demixing...
+2025-08-14 01:10:07,280 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 01:10:07,280 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 01:10:07,280 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 01:10:07,280 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 01:10:07,281 - INFO - 📝 Renombrado: 'hilton_silva_-_que_sera_de_mi.mp3' → 'hilton_silva_-_que_sera_de_mi.mp3'
+2025-08-14 01:10:07,281 - INFO - 📝 Renombrado: 'el_delincuente.mp3' → 'el_delincuente.mp3'
+2025-08-14 01:10:07,281 - WARNING - ⚠️  Ya existe 'tu_nombre_la_unica_tropical.mp3', saltando renombrado de 'TU_NOMBRE_LA_UNICA_TROPICAL.mp3'
+2025-08-14 01:10:07,281 - INFO - 📝 Renombrado: 'mi_historia_entre_tus_dedos.mp3' → 'mi_historia_entre_tus_dedos.mp3'
+2025-08-14 01:10:07,281 - WARNING - ⚠️  Ya existe 'venganza.mp3', saltando renombrado de 'VengAnzA.mp3'
+2025-08-14 01:10:07,282 - INFO - 📝 Renombrado: 'parranda12.mp3' → 'parranda12.mp3'
+2025-08-14 01:10:07,282 - INFO - 📝 Renombrado: 'golpes_en__el_corazon.mp3' → 'golpes_en__el_corazon.mp3'
+2025-08-14 01:10:07,282 - WARNING - ⚠️  Ya existe 'tarde_en_tu_vida.mp3', saltando renombrado de 'Tarde_En_Tu_Vida.mp3'
+2025-08-14 01:10:07,282 - INFO - 📝 Renombrado: 'mix_la_cadena_se_rompio.mp3' → 'mix_la_cadena_se_rompio.mp3'
+2025-08-14 01:10:07,282 - INFO - 📝 Renombrado: 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3' → 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3'
+2025-08-14 01:10:07,282 - WARNING - ⚠️  Ya existe 'inolvidable.mp3', saltando renombrado de 'Inolvidable.mp3'
+2025-08-14 01:10:07,282 - INFO - 📝 Renombrado: 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3' → 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3'
+2025-08-14 01:10:07,282 - INFO - ✓ Se renombraron 8 archivos
+2025-08-14 01:10:07,282 - INFO -   • hilton_silva_-_que_sera_de_mi.mp3 → hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:10:07,282 - INFO -   • el_delincuente.mp3 → el_delincuente.mp3
+2025-08-14 01:10:07,282 - INFO -   • mi_historia_entre_tus_dedos.mp3 → mi_historia_entre_tus_dedos.mp3
+2025-08-14 01:10:07,282 - INFO -   • parranda12.mp3 → parranda12.mp3
+2025-08-14 01:10:07,282 - INFO -   • golpes_en__el_corazon.mp3 → golpes_en__el_corazon.mp3
+2025-08-14 01:10:07,282 - INFO -   • mix_la_cadena_se_rompio.mp3 → mix_la_cadena_se_rompio.mp3
+2025-08-14 01:10:07,282 - INFO -   • mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3 → mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3
+2025-08-14 01:10:07,283 - INFO -   • mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3 → mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3
+2025-08-14 01:10:07,283 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 01:10:07,283 - INFO - Encontrados 12 archivos de audio para procesar
+2025-08-14 01:10:07,283 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 01:10:07,283 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 01:10:07,283 - INFO - 
+--- Procesando archivo 1/12 ---
+2025-08-14 01:10:07,284 - INFO - Procesando: hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:10:07,284 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:10:07,284 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/hilton_silva_-_que_sera_de_mi.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:10:07,284 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:10:07,284 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:10:07,284 - DEBUG - Running in CPU mode
+2025-08-14 01:10:07,285 - DEBUG - Reading model settings...
+2025-08-14 01:10:07,302 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:10:07,303 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:10:07,303 - DEBUG - Loading model...
+2025-08-14 01:10:07,345 - INFO - Running inference...
+2025-08-14 01:10:07,675 - INFO - Demixing...
+2025-08-14 01:11:10,149 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 01:11:10,149 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 01:11:10,149 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 01:11:10,149 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 01:11:10,150 - INFO - 📝 Renombrado: 'hilton_silva_-_que_sera_de_mi.mp3' → 'hilton_silva_-_que_sera_de_mi.mp3'
+2025-08-14 01:11:10,150 - INFO - 📝 Renombrado: 'el_delincuente.mp3' → 'el_delincuente.mp3'
+2025-08-14 01:11:10,150 - INFO - 📝 Renombrado: 'TU_NOMBRE_LA_UNICA_TROPICAL.mp3' → 'tu_nombre_la_unica_tropical.mp3'
+2025-08-14 01:11:10,150 - INFO - 📝 Renombrado: 'mi_historia_entre_tus_dedos.mp3' → 'mi_historia_entre_tus_dedos.mp3'
+2025-08-14 01:11:10,151 - INFO - 📝 Renombrado: 'VengAnzA.mp3' → 'venganza.mp3'
+2025-08-14 01:11:10,151 - INFO - 📝 Renombrado: 'parranda12.mp3' → 'parranda12.mp3'
+2025-08-14 01:11:10,151 - INFO - 📝 Renombrado: 'golpes_en__el_corazon.mp3' → 'golpes_en__el_corazon.mp3'
+2025-08-14 01:11:10,152 - INFO - 📝 Renombrado: 'Tarde_En_Tu_Vida.mp3' → 'tarde_en_tu_vida.mp3'
+2025-08-14 01:11:10,152 - INFO - 📝 Renombrado: 'mix_la_cadena_se_rompio.mp3' → 'mix_la_cadena_se_rompio.mp3'
+2025-08-14 01:11:10,152 - INFO - 📝 Renombrado: 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3' → 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3'
+2025-08-14 01:11:10,152 - INFO - 📝 Renombrado: 'Inolvidable.mp3' → 'inolvidable.mp3'
+2025-08-14 01:11:10,152 - INFO - 📝 Renombrado: 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3' → 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3'
+2025-08-14 01:11:10,152 - INFO - ✓ Se renombraron 12 archivos
+2025-08-14 01:11:10,152 - INFO -   • hilton_silva_-_que_sera_de_mi.mp3 → hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:11:10,152 - INFO -   • el_delincuente.mp3 → el_delincuente.mp3
+2025-08-14 01:11:10,152 - INFO -   • TU_NOMBRE_LA_UNICA_TROPICAL.mp3 → tu_nombre_la_unica_tropical.mp3
+2025-08-14 01:11:10,152 - INFO -   • mi_historia_entre_tus_dedos.mp3 → mi_historia_entre_tus_dedos.mp3
+2025-08-14 01:11:10,152 - INFO -   • VengAnzA.mp3 → venganza.mp3
+2025-08-14 01:11:10,152 - INFO -   • parranda12.mp3 → parranda12.mp3
+2025-08-14 01:11:10,153 - INFO -   • golpes_en__el_corazon.mp3 → golpes_en__el_corazon.mp3
+2025-08-14 01:11:10,153 - INFO -   • Tarde_En_Tu_Vida.mp3 → tarde_en_tu_vida.mp3
+2025-08-14 01:11:10,153 - INFO -   • mix_la_cadena_se_rompio.mp3 → mix_la_cadena_se_rompio.mp3
+2025-08-14 01:11:10,153 - INFO -   • mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3 → mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3
+2025-08-14 01:11:10,153 - INFO -   • Inolvidable.mp3 → inolvidable.mp3
+2025-08-14 01:11:10,153 - INFO -   • mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3 → mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3
+2025-08-14 01:11:10,153 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 01:11:10,153 - INFO - Encontrados 12 archivos de audio para procesar
+2025-08-14 01:11:10,153 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 01:11:10,153 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 01:11:10,153 - INFO - 
+--- Procesando archivo 1/12 ---
+2025-08-14 01:11:10,155 - INFO - Procesando: hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:11:10,155 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:11:10,155 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/hilton_silva_-_que_sera_de_mi.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:11:10,155 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:11:10,155 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:11:10,155 - DEBUG - Running in CPU mode
+2025-08-14 01:11:10,155 - DEBUG - Reading model settings...
+2025-08-14 01:11:10,170 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:11:10,172 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:11:10,172 - DEBUG - Loading model...
+2025-08-14 01:11:10,210 - INFO - Running inference...
+2025-08-14 01:11:10,450 - INFO - Demixing...
+2025-08-14 01:12:30,788 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 01:12:30,788 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 01:12:30,788 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 01:12:30,789 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 01:12:30,790 - INFO - 📝 Renombrado: 'hilton_silva_-_que_sera_de_mi.mp3' → 'hilton_silva_-_que_sera_de_mi.mp3'
+2025-08-14 01:12:30,790 - INFO - 📝 Renombrado: 'el_delincuente.mp3' → 'el_delincuente.mp3'
+2025-08-14 01:12:30,790 - INFO - 📝 Renombrado: 'tu_nombre_la_unica_tropical.mp3' → 'tu_nombre_la_unica_tropical.mp3'
+2025-08-14 01:12:30,790 - INFO - 📝 Renombrado: 'mi_historia_entre_tus_dedos.mp3' → 'mi_historia_entre_tus_dedos.mp3'
+2025-08-14 01:12:30,790 - INFO - 📝 Renombrado: 'venganza.mp3' → 'venganza.mp3'
+2025-08-14 01:12:30,791 - INFO - 📝 Renombrado: 'parranda12.mp3' → 'parranda12.mp3'
+2025-08-14 01:12:30,791 - INFO - 📝 Renombrado: 'golpes_en__el_corazon.mp3' → 'golpes_en__el_corazon.mp3'
+2025-08-14 01:12:30,791 - INFO - 📝 Renombrado: 'tarde_en_tu_vida.mp3' → 'tarde_en_tu_vida.mp3'
+2025-08-14 01:12:30,792 - INFO - 📝 Renombrado: 'mix_la_cadena_se_rompio.mp3' → 'mix_la_cadena_se_rompio.mp3'
+2025-08-14 01:12:30,792 - INFO - 📝 Renombrado: 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3' → 'mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3'
+2025-08-14 01:12:30,792 - INFO - 📝 Renombrado: 'inolvidable.mp3' → 'inolvidable.mp3'
+2025-08-14 01:12:30,792 - INFO - 📝 Renombrado: 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3' → 'mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3'
+2025-08-14 01:12:30,792 - INFO - ✓ Se renombraron 12 archivos
+2025-08-14 01:12:30,792 - INFO -   • hilton_silva_-_que_sera_de_mi.mp3 → hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:12:30,792 - INFO -   • el_delincuente.mp3 → el_delincuente.mp3
+2025-08-14 01:12:30,792 - INFO -   • tu_nombre_la_unica_tropical.mp3 → tu_nombre_la_unica_tropical.mp3
+2025-08-14 01:12:30,792 - INFO -   • mi_historia_entre_tus_dedos.mp3 → mi_historia_entre_tus_dedos.mp3
+2025-08-14 01:12:30,792 - INFO -   • venganza.mp3 → venganza.mp3
+2025-08-14 01:12:30,792 - INFO -   • parranda12.mp3 → parranda12.mp3
+2025-08-14 01:12:30,792 - INFO -   • golpes_en__el_corazon.mp3 → golpes_en__el_corazon.mp3
+2025-08-14 01:12:30,792 - INFO -   • tarde_en_tu_vida.mp3 → tarde_en_tu_vida.mp3
+2025-08-14 01:12:30,792 - INFO -   • mix_la_cadena_se_rompio.mp3 → mix_la_cadena_se_rompio.mp3
+2025-08-14 01:12:30,792 - INFO -   • mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3 → mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3
+2025-08-14 01:12:30,792 - INFO -   • inolvidable.mp3 → inolvidable.mp3
+2025-08-14 01:12:30,792 - INFO -   • mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3 → mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3
+2025-08-14 01:12:30,794 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 01:12:30,794 - INFO - Encontrados 12 archivos de audio para procesar
+2025-08-14 01:12:30,794 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 01:12:30,794 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 01:12:30,794 - INFO - 
+--- Procesando archivo 1/12 ---
+2025-08-14 01:12:30,795 - INFO - Procesando: hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:12:30,795 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:12:30,795 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/hilton_silva_-_que_sera_de_mi.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:12:30,795 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:12:30,795 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:12:30,795 - DEBUG - Running in CPU mode
+2025-08-14 01:12:30,795 - DEBUG - Reading model settings...
+2025-08-14 01:12:30,824 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:12:30,825 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:12:30,825 - DEBUG - Loading model...
+2025-08-14 01:12:30,865 - INFO - Running inference...
+2025-08-14 01:12:31,106 - INFO - Demixing...
+2025-08-14 01:14:38,549 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.9732422232627869
+2025-08-14 01:14:40,454 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.9975732564926147
+2025-08-14 01:14:40,462 - DEBUG - Normalization Set True: Primary source - Max:0.9975732564926147
+2025-08-14 01:14:40,471 - DEBUG - Normalization Set True: Mixture - Max:1.0356405973434448
+2025-08-14 01:14:40,482 - INFO - Saving Instrumental stem...
+2025-08-14 01:14:40,600 - INFO - Saving Vocals stem...
+2025-08-14 01:14:40,757 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/hilton_silva_-_que_sera_de_mi_instrumental.wav
+2025-08-14 01:14:40,767 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/hilton_silva_-_que_sera_de_mi_vocals.wav
+2025-08-14 01:14:40,767 - INFO - ✓ Separación completada exitosamente para: hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:14:40,811 - INFO - ✓ Archivo movido a backup: hilton_silva_-_que_sera_de_mi.mp3
+2025-08-14 01:14:40,811 - INFO - 
+--- Procesando archivo 2/12 ---
+2025-08-14 01:14:40,811 - INFO - Procesando: el_delincuente.mp3
+2025-08-14 01:14:40,811 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:14:40,812 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/el_delincuente.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:14:40,812 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:14:40,812 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:14:40,812 - DEBUG - Running in CPU mode
+2025-08-14 01:14:40,812 - DEBUG - Reading model settings...
+2025-08-14 01:14:40,830 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:14:40,832 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:14:40,832 - DEBUG - Loading model...
+2025-08-14 01:14:40,875 - INFO - Running inference...
+2025-08-14 01:14:41,004 - INFO - Demixing...
+2025-08-14 01:16:30,533 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.2449767589569092
+2025-08-14 01:16:30,533 - DEBUG - The result was normalized.
+2025-08-14 01:16:32,064 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 01:16:32,064 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.2864713668823242
+2025-08-14 01:16:32,064 - DEBUG - The result was normalized.
+2025-08-14 01:16:32,075 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 01:16:32,083 - DEBUG - Normalization Set True: Mixture - Max:1.255094051361084
+2025-08-14 01:16:32,092 - INFO - Saving Instrumental stem...
+2025-08-14 01:16:32,193 - INFO - Saving Vocals stem...
+2025-08-14 01:16:32,319 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/el_delincuente_instrumental.wav
+2025-08-14 01:16:32,328 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/el_delincuente_vocals.wav
+2025-08-14 01:16:32,328 - INFO - ✓ Separación completada exitosamente para: el_delincuente.mp3
+2025-08-14 01:16:32,359 - INFO - ✓ Archivo movido a backup: el_delincuente.mp3
+2025-08-14 01:16:32,359 - INFO - 
+--- Procesando archivo 3/12 ---
+2025-08-14 01:16:32,359 - INFO - Procesando: tu_nombre_la_unica_tropical.mp3
+2025-08-14 01:16:32,360 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:16:32,360 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/tu_nombre_la_unica_tropical.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:16:32,360 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:16:32,360 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:16:32,360 - DEBUG - Running in CPU mode
+2025-08-14 01:16:32,360 - DEBUG - Reading model settings...
+2025-08-14 01:16:32,377 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:16:32,378 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:16:32,378 - DEBUG - Loading model...
+2025-08-14 01:16:32,419 - INFO - Running inference...
+2025-08-14 01:16:32,571 - INFO - Demixing...
+2025-08-14 01:18:49,297 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.336508870124817
+2025-08-14 01:18:49,297 - DEBUG - The result was normalized.
+2025-08-14 01:18:51,285 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 01:18:51,285 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.2253998517990112
+2025-08-14 01:18:51,285 - DEBUG - The result was normalized.
+2025-08-14 01:18:51,299 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 01:18:51,308 - DEBUG - Normalization Set True: Mixture - Max:1.195512056350708
+2025-08-14 01:18:51,320 - INFO - Saving Instrumental stem...
+2025-08-14 01:18:51,445 - INFO - Saving Vocals stem...
+2025-08-14 01:18:51,609 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/tu_nombre_la_unica_tropical_instrumental.wav
+2025-08-14 01:18:51,621 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/tu_nombre_la_unica_tropical_vocals.wav
+2025-08-14 01:18:51,621 - INFO - ✓ Separación completada exitosamente para: tu_nombre_la_unica_tropical.mp3
+2025-08-14 01:18:51,656 - INFO - ✓ Archivo movido a backup: tu_nombre_la_unica_tropical.mp3
+2025-08-14 01:18:51,656 - INFO - 
+--- Procesando archivo 4/12 ---
+2025-08-14 01:18:51,656 - INFO - Procesando: mi_historia_entre_tus_dedos.mp3
+2025-08-14 01:18:51,657 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:18:51,657 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/mi_historia_entre_tus_dedos.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:18:51,657 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:18:51,657 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:18:51,657 - DEBUG - Running in CPU mode
+2025-08-14 01:18:51,657 - DEBUG - Reading model settings...
+2025-08-14 01:18:51,675 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:18:51,676 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:18:51,676 - DEBUG - Loading model...
+2025-08-14 01:18:51,718 - INFO - Running inference...
+2025-08-14 01:18:51,898 - INFO - Demixing...
+2025-08-14 01:21:28,785 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.9124533534049988
+2025-08-14 01:21:31,010 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.9352646470069885
+2025-08-14 01:21:31,019 - DEBUG - Normalization Set True: Primary source - Max:0.9352646470069885
+2025-08-14 01:21:31,030 - DEBUG - Normalization Set True: Mixture - Max:0.9683195352554321
+2025-08-14 01:21:31,044 - INFO - Saving Instrumental stem...
+2025-08-14 01:21:31,188 - INFO - Saving Vocals stem...
+2025-08-14 01:21:31,372 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/mi_historia_entre_tus_dedos_instrumental.wav
+2025-08-14 01:21:31,386 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/mi_historia_entre_tus_dedos_vocals.wav
+2025-08-14 01:21:31,386 - INFO - ✓ Separación completada exitosamente para: mi_historia_entre_tus_dedos.mp3
+2025-08-14 01:21:31,419 - INFO - ✓ Archivo movido a backup: mi_historia_entre_tus_dedos.mp3
+2025-08-14 01:21:31,419 - INFO - 
+--- Procesando archivo 5/12 ---
+2025-08-14 01:21:31,419 - INFO - Procesando: venganza.mp3
+2025-08-14 01:21:31,420 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:21:31,420 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/venganza.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:21:31,420 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:21:31,420 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:21:31,420 - DEBUG - Running in CPU mode
+2025-08-14 01:21:31,420 - DEBUG - Reading model settings...
+2025-08-14 01:21:31,438 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:21:31,439 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:21:31,439 - DEBUG - Loading model...
+2025-08-14 01:21:31,482 - INFO - Running inference...
+2025-08-14 01:21:31,604 - INFO - Demixing...
+2025-08-14 01:23:19,189 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8699873685836792
+2025-08-14 01:23:20,700 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8917370438575745
+2025-08-14 01:23:20,706 - DEBUG - Normalization Set True: Primary source - Max:0.8917370438575745
+2025-08-14 01:23:20,713 - DEBUG - Normalization Set True: Mixture - Max:0.8833535313606262
+2025-08-14 01:23:20,722 - INFO - Saving Instrumental stem...
+2025-08-14 01:23:20,819 - INFO - Saving Vocals stem...
+2025-08-14 01:23:20,945 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/venganza_instrumental.wav
+2025-08-14 01:23:20,953 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/venganza_vocals.wav
+2025-08-14 01:23:20,953 - INFO - ✓ Separación completada exitosamente para: venganza.mp3
+2025-08-14 01:23:20,986 - INFO - ✓ Archivo movido a backup: venganza.mp3
+2025-08-14 01:23:20,986 - INFO - 
+--- Procesando archivo 6/12 ---
+2025-08-14 01:23:20,986 - INFO - Procesando: parranda12.mp3
+2025-08-14 01:23:20,986 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:23:20,986 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/parranda12.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:23:20,986 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:23:20,986 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:23:20,986 - DEBUG - Running in CPU mode
+2025-08-14 01:23:20,987 - DEBUG - Reading model settings...
+2025-08-14 01:23:21,005 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:23:21,006 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:23:21,006 - DEBUG - Loading model...
+2025-08-14 01:23:21,048 - INFO - Running inference...
+2025-08-14 01:23:21,388 - INFO - Demixing...
+2025-08-14 01:28:08,920 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.6949486136436462
+2025-08-14 01:28:13,339 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.7123222947120667
+2025-08-14 01:28:13,363 - DEBUG - Normalization Set True: Primary source - Max:0.7123222947120667
+2025-08-14 01:28:13,387 - DEBUG - Normalization Set True: Mixture - Max:0.8113800287246704
+2025-08-14 01:28:13,414 - INFO - Saving Instrumental stem...
+2025-08-14 01:28:13,683 - INFO - Saving Vocals stem...
+2025-08-14 01:28:14,032 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/parranda12_instrumental.wav
+2025-08-14 01:28:14,053 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/parranda12_vocals.wav
+2025-08-14 01:28:14,053 - INFO - ✓ Separación completada exitosamente para: parranda12.mp3
+2025-08-14 01:28:14,089 - INFO - ✓ Archivo movido a backup: parranda12.mp3
+2025-08-14 01:28:14,089 - INFO - 
+--- Procesando archivo 7/12 ---
+2025-08-14 01:28:14,090 - INFO - Procesando: golpes_en__el_corazon.mp3
+2025-08-14 01:28:14,090 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:28:14,091 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/golpes_en__el_corazon.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:28:14,091 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:28:14,091 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:28:14,091 - DEBUG - Running in CPU mode
+2025-08-14 01:28:14,091 - DEBUG - Reading model settings...
+2025-08-14 01:28:14,109 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:28:14,111 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:28:14,111 - DEBUG - Loading model...
+2025-08-14 01:28:14,155 - INFO - Running inference...
+2025-08-14 01:28:14,296 - INFO - Demixing...
+2025-08-14 01:30:22,410 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.3376243114471436
+2025-08-14 01:30:22,410 - DEBUG - The result was normalized.
+2025-08-14 01:30:24,209 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 01:30:24,209 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.1559605598449707
+2025-08-14 01:30:24,209 - DEBUG - The result was normalized.
+2025-08-14 01:30:24,228 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 01:30:24,235 - DEBUG - Normalization Set True: Mixture - Max:1.1277663707733154
+2025-08-14 01:30:24,248 - INFO - Saving Instrumental stem...
+2025-08-14 01:30:24,361 - INFO - Saving Vocals stem...
+2025-08-14 01:30:24,505 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/golpes_en__el_corazon_instrumental.wav
+2025-08-14 01:30:24,514 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/golpes_en__el_corazon_vocals.wav
+2025-08-14 01:30:24,514 - INFO - ✓ Separación completada exitosamente para: golpes_en__el_corazon.mp3
+2025-08-14 01:30:24,536 - INFO - ✓ Archivo movido a backup: golpes_en__el_corazon.mp3
+2025-08-14 01:30:24,536 - INFO - 
+--- Procesando archivo 8/12 ---
+2025-08-14 01:30:24,537 - INFO - Procesando: tarde_en_tu_vida.mp3
+2025-08-14 01:30:24,538 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:30:24,538 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/tarde_en_tu_vida.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:30:24,538 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:30:24,538 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:30:24,538 - DEBUG - Running in CPU mode
+2025-08-14 01:30:24,538 - DEBUG - Reading model settings...
+2025-08-14 01:30:24,552 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:30:24,553 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:30:24,553 - DEBUG - Loading model...
+2025-08-14 01:30:24,585 - INFO - Running inference...
+2025-08-14 01:30:29,865 - INFO - Demixing...
+2025-08-14 01:32:25,035 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.0181457996368408
+2025-08-14 01:32:25,036 - DEBUG - The result was normalized.
+2025-08-14 01:32:26,668 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 01:32:26,668 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.0455360412597656
+2025-08-14 01:32:26,668 - DEBUG - The result was normalized.
+2025-08-14 01:32:26,679 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 01:32:26,686 - DEBUG - Normalization Set True: Mixture - Max:1.0200351476669312
+2025-08-14 01:32:26,694 - INFO - Saving Instrumental stem...
+2025-08-14 01:32:26,799 - INFO - Saving Vocals stem...
+2025-08-14 01:32:26,933 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/tarde_en_tu_vida_instrumental.wav
+2025-08-14 01:32:26,942 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/tarde_en_tu_vida_vocals.wav
+2025-08-14 01:32:26,942 - INFO - ✓ Separación completada exitosamente para: tarde_en_tu_vida.mp3
+2025-08-14 01:32:26,969 - INFO - ✓ Archivo movido a backup: tarde_en_tu_vida.mp3
+2025-08-14 01:32:26,969 - INFO - 
+--- Procesando archivo 9/12 ---
+2025-08-14 01:32:26,969 - INFO - Procesando: mix_la_cadena_se_rompio.mp3
+2025-08-14 01:32:26,970 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:32:26,970 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/mix_la_cadena_se_rompio.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:32:26,970 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:32:26,970 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:32:26,970 - DEBUG - Running in CPU mode
+2025-08-14 01:32:26,970 - DEBUG - Reading model settings...
+2025-08-14 01:32:26,987 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:32:26,988 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:32:26,988 - DEBUG - Loading model...
+2025-08-14 01:32:27,028 - INFO - Running inference...
+2025-08-14 01:32:27,349 - INFO - Demixing...
+2025-08-14 01:37:34,581 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.1043756008148193
+2025-08-14 01:37:34,582 - DEBUG - The result was normalized.
+2025-08-14 01:37:39,063 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 01:37:39,063 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.065557837486267
+2025-08-14 01:37:39,063 - DEBUG - The result was normalized.
+2025-08-14 01:37:39,104 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 01:37:39,130 - DEBUG - Normalization Set True: Mixture - Max:1.0395686626434326
+2025-08-14 01:37:39,160 - INFO - Saving Instrumental stem...
+2025-08-14 01:37:39,442 - INFO - Saving Vocals stem...
+2025-08-14 01:37:39,799 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/mix_la_cadena_se_rompio_instrumental.wav
+2025-08-14 01:37:39,822 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/mix_la_cadena_se_rompio_vocals.wav
+2025-08-14 01:37:39,822 - INFO - ✓ Separación completada exitosamente para: mix_la_cadena_se_rompio.mp3
+2025-08-14 01:37:39,856 - INFO - ✓ Archivo movido a backup: mix_la_cadena_se_rompio.mp3
+2025-08-14 01:37:39,856 - INFO - 
+--- Procesando archivo 10/12 ---
+2025-08-14 01:37:39,856 - INFO - Procesando: mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3
+2025-08-14 01:37:39,857 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:37:39,857 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:37:39,857 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:37:39,857 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:37:39,857 - DEBUG - Running in CPU mode
+2025-08-14 01:37:39,857 - DEBUG - Reading model settings...
+2025-08-14 01:37:39,875 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:37:39,877 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:37:39,877 - DEBUG - Loading model...
+2025-08-14 01:37:39,920 - INFO - Running inference...
+2025-08-14 01:37:40,097 - INFO - Demixing...
+2025-08-14 01:40:37,282 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.9306672215461731
+2025-08-14 01:40:39,892 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.9539338946342468
+2025-08-14 01:40:39,904 - DEBUG - Normalization Set True: Primary source - Max:0.9539338946342468
+2025-08-14 01:40:39,916 - DEBUG - Normalization Set True: Mixture - Max:0.9698071479797363
+2025-08-14 01:40:39,930 - INFO - Saving Instrumental stem...
+2025-08-14 01:40:40,098 - INFO - Saving Vocals stem...
+2025-08-14 01:40:40,318 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/mi_niña_bonita_-_corazón_sensual__san_valentin_2020_instrumental.wav
+2025-08-14 01:40:40,336 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/mi_niña_bonita_-_corazón_sensual__san_valentin_2020_vocals.wav
+2025-08-14 01:40:40,336 - INFO - ✓ Separación completada exitosamente para: mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3
+2025-08-14 01:40:40,376 - INFO - ✓ Archivo movido a backup: mi_niña_bonita_-_corazón_sensual__san_valentin_2020.mp3
+2025-08-14 01:40:40,376 - INFO - 
+--- Procesando archivo 11/12 ---
+2025-08-14 01:40:40,377 - INFO - Procesando: inolvidable.mp3
+2025-08-14 01:40:40,377 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:40:40,377 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/inolvidable.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:40:40,377 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:40:40,377 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:40:40,377 - DEBUG - Running in CPU mode
+2025-08-14 01:40:40,377 - DEBUG - Reading model settings...
+2025-08-14 01:40:40,396 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:40:40,397 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:40:40,397 - DEBUG - Loading model...
+2025-08-14 01:40:40,442 - INFO - Running inference...
+2025-08-14 01:40:40,558 - INFO - Demixing...
+2025-08-14 01:42:21,693 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8788480162620544
+2025-08-14 01:42:23,172 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.9008191823959351
+2025-08-14 01:42:23,178 - DEBUG - Normalization Set True: Primary source - Max:0.9008191823959351
+2025-08-14 01:42:23,185 - DEBUG - Normalization Set True: Mixture - Max:0.8159462809562683
+2025-08-14 01:42:23,193 - INFO - Saving Instrumental stem...
+2025-08-14 01:42:23,286 - INFO - Saving Vocals stem...
+2025-08-14 01:42:23,404 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/inolvidable_instrumental.wav
+2025-08-14 01:42:23,412 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/inolvidable_vocals.wav
+2025-08-14 01:42:23,412 - INFO - ✓ Separación completada exitosamente para: inolvidable.mp3
+2025-08-14 01:42:23,447 - INFO - ✓ Archivo movido a backup: inolvidable.mp3
+2025-08-14 01:42:23,447 - INFO - 
+--- Procesando archivo 12/12 ---
+2025-08-14 01:42:23,448 - INFO - Procesando: mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3
+2025-08-14 01:42:23,448 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 01:42:23,448 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 01:42:23,448 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 01:42:23,448 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 01:42:23,449 - DEBUG - Running in CPU mode
+2025-08-14 01:42:23,449 - DEBUG - Reading model settings...
+2025-08-14 01:42:23,466 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 01:42:23,468 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 01:42:23,468 - DEBUG - Loading model...
+2025-08-14 01:42:23,510 - INFO - Running inference...
+2025-08-14 01:42:23,816 - INFO - Demixing...
+2025-08-14 01:47:04,204 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.2656251192092896
+2025-08-14 01:47:04,205 - DEBUG - The result was normalized.
+2025-08-14 01:47:08,182 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 01:47:08,182 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.1227238178253174
+2025-08-14 01:47:08,182 - DEBUG - The result was normalized.
+2025-08-14 01:47:08,230 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 01:47:08,251 - DEBUG - Normalization Set True: Mixture - Max:1.095340371131897
+2025-08-14 01:47:08,284 - INFO - Saving Instrumental stem...
+2025-08-14 01:47:08,531 - INFO - Saving Vocals stem...
+2025-08-14 01:47:08,850 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1)_instrumental.wav
+2025-08-14 01:47:08,870 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1)_vocals.wav
+2025-08-14 01:47:08,870 - INFO - ✓ Separación completada exitosamente para: mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3
+2025-08-14 01:47:08,918 - INFO - ✓ Archivo movido a backup: mix_la_llamada_de_mi_ex_-_sentimiento_tropical_2022_(1).mp3
+2025-08-14 01:47:08,918 - INFO - 
+=== RESUMEN FINAL ===
+2025-08-14 01:47:08,918 - INFO - Total de archivos: 12
+2025-08-14 01:47:08,918 - INFO - Procesados exitosamente: 12
+2025-08-14 01:47:08,918 - INFO - Errores: 0
+2025-08-14 01:47:08,918 - INFO - 
+=== PROCESAMIENTO COMPLETADO ===
+2025-08-14 13:50:41,361 - INFO - === INICIANDO PROCESAMIENTO POR LOTES ===
+2025-08-14 13:50:41,361 - INFO - Directorio de entrada: /Users/heyner.rivas/Documents/musica/input
+2025-08-14 13:50:41,361 - INFO - Directorio de salida: /Users/heyner.rivas/Documents/musica/output
+2025-08-14 13:50:41,362 - INFO - === NORMALIZANDO NOMBRES DE ARCHIVOS ===
+2025-08-14 13:50:41,362 - INFO - 📝 Renombrado: 'Mix_Mi_Vecina_-_Liz_Garay_y_Orquesta.mp3' → 'mix_mi_vecina_-_liz_garay_y_orquesta.mp3'
+2025-08-14 13:50:41,363 - INFO - 📝 Renombrado: 'Punto_de_Partida_-_Caribenos_48_ANOS_En_Vivo.mp3' → 'punto_de_partida_-_caribenos_48_anos_en_vivo.mp3'
+2025-08-14 13:50:41,363 - INFO - 📝 Renombrado: 'Debo_Ser_Una_Idiota_Armonia_10.mp3' → 'debo_ser_una_idiota_armonia_10.mp3'
+2025-08-14 13:50:41,364 - INFO - 📝 Renombrado: 'Parranda_5_-_Los_4_De_La_Cumbia.mp3' → 'parranda_5_-_los_4_de_la_cumbia.mp3'
+2025-08-14 13:50:41,364 - INFO - 📝 Renombrado: 'NO_QUIERO_ESTAR_SOLO_-_LA_UNICA_TROPICAL_VIDEOCLIP.mp3' → 'no_quiero_estar_solo_-_la_unica_tropical_videoclip.mp3'
+2025-08-14 13:50:41,364 - INFO - 📝 Renombrado: 'MI_PRIMER_AMOR_-_LA_UNICA_TROPICAL_SESION_EN_VIVO.mp3' → 'mi_primer_amor_-_la_unica_tropical_sesion_en_vivo.mp3'
+2025-08-14 13:50:41,365 - INFO - 📝 Renombrado: 'TRAICIONERA_-_LA_UNICA_TROPICAL_SESION_EN_VIVO.mp3' → 'traicionera_-_la_unica_tropical_sesion_en_vivo.mp3'
+2025-08-14 13:50:41,365 - INFO - 📝 Renombrado: 'COMO_TE_OLVIDO_-_DANITZA_Y_SUS_AMIGOS_THAMARA_GOMEZ.mp3' → 'como_te_olvido_-_danitza_y_sus_amigos_thamara_gomez.mp3'
+2025-08-14 13:50:41,365 - INFO - 📝 Renombrado: 'Esta_Vez_Me_Enamore.mp3' → 'esta_vez_me_enamore.mp3'
+2025-08-14 13:50:41,365 - INFO - 📝 Renombrado: 'Grupo_5_-_Mix_Shapis_Movistar_Arena_Chile.mp3' → 'grupo_5_-_mix_shapis_movistar_arena_chile.mp3'
+2025-08-14 13:50:41,366 - INFO - 📝 Renombrado: 'APRENDERE_-_CORAZON_SERRANO_VIDEO_CLIP_OFICIAL.mp3' → 'aprendere_-_corazon_serrano_video_clip_oficial.mp3'
+2025-08-14 13:50:41,366 - INFO - 📝 Renombrado: 'Tomar_para_Olvidar_Version_con_Ernesto_Pimentel.mp3' → 'tomar_para_olvidar_version_con_ernesto_pimentel.mp3'
+2025-08-14 13:50:41,366 - INFO - 📝 Renombrado: 'TU_NOMBRE_-_LA_UNICA_TROPICAL_VIDEOCLIP.mp3' → 'tu_nombre_-_la_unica_tropical_videoclip.mp3'
+2025-08-14 13:50:41,367 - INFO - 📝 Renombrado: 'Perdidos_-_La_Unica_Tropical_Ft_Amy_Gutierrez_26_Aniversario.mp3' → 'perdidos_-_la_unica_tropical_ft_amy_gutierrez_26_aniversario.mp3'
+2025-08-14 13:50:41,367 - INFO - 📝 Renombrado: 'Agua_Marina_-_Ni_Perdon_Ni_Olvido_En_Vivo.mp3' → 'agua_marina_-_ni_perdon_ni_olvido_en_vivo.mp3'
+2025-08-14 13:50:41,367 - INFO - 📝 Renombrado: 'Sal_de_mi_vida_-_La_Unica_Tropical_Video_Oficial.mp3' → 'sal_de_mi_vida_-_la_unica_tropical_video_oficial.mp3'
+2025-08-14 13:50:41,368 - INFO - 📝 Renombrado: 'Corazon_Serrano_-_Lo_Siento_En_Vivo.mp3' → 'corazon_serrano_-_lo_siento_en_vivo.mp3'
+2025-08-14 13:50:41,368 - INFO - 📝 Renombrado: 'Tattoo_-_La_Unica_Tropical_Sesion_en_Vivo.mp3' → 'tattoo_-_la_unica_tropical_sesion_en_vivo.mp3'
+2025-08-14 13:50:41,368 - INFO - 📝 Renombrado: 'Mix_Ella_mintio_-_La_unica_tropical_EN_VIVO_4K.mp3' → 'mix_ella_mintio_-_la_unica_tropical_en_vivo_4k.mp3'
+2025-08-14 13:50:41,368 - INFO - 📝 Renombrado: 'Acabame.mp3' → 'acabame.mp3'
+2025-08-14 13:50:41,369 - INFO - 📝 Renombrado: 'Armonia_10_de_Walther_Lozada_-_Mi_Mundo_sin_ella.mp3' → 'armonia_10_de_walther_lozada_-_mi_mundo_sin_ella.mp3'
+2025-08-14 13:50:41,369 - INFO - 📝 Renombrado: 'GOLPES_EN_EL_CORAZON_-_DANITZA_Y_SUS_AMIGOS_JORGE_CHAPA.mp3' → 'golpes_en_el_corazon_-_danitza_y_sus_amigos_jorge_chapa.mp3'
+2025-08-14 13:50:41,369 - INFO - 📝 Renombrado: 'TU_NOMBRE_-_LA_UNICA_TROPICAL_EN_VIVO.mp3' → 'tu_nombre_-_la_unica_tropical_en_vivo.mp3'
+2025-08-14 13:50:41,369 - INFO - 📝 Renombrado: 'ARMONIA_10___SERRANA_PERCY_CHAPONAY___EN_SANTA_2012___VIDEO_ORIGINAL.mp3' → 'armonia_10___serrana_percy_chaponay___en_santa_2012___video_original.mp3'
+2025-08-14 13:50:41,370 - INFO - 📝 Renombrado: 'Armonia_10_-_Cantinero_de_Piura_Infopesa_Canta_-_Percy_Chaponay.mp3' → 'armonia_10_-_cantinero_de_piura_infopesa_canta_-_percy_chaponay.mp3'
+2025-08-14 13:50:41,370 - INFO - 📝 Renombrado: 'Venganza.mp3' → 'venganza.mp3'
+2025-08-14 13:50:41,370 - INFO - 📝 Renombrado: 'Agua_Marina_-_Perdiste_Tu_Lugar_En_Vivo.mp3' → 'agua_marina_-_perdiste_tu_lugar_en_vivo.mp3'
+2025-08-14 13:50:41,371 - INFO - 📝 Renombrado: 'Pero_No_Puedo_Vivir_Sin_Ti.mp3' → 'pero_no_puedo_vivir_sin_ti.mp3'
+2025-08-14 13:50:41,372 - INFO - 📝 Renombrado: 'La_Duda.mp3' → 'la_duda.mp3'
+2025-08-14 13:50:41,373 - INFO - 📝 Renombrado: 'ASESINA_DE_AMOR_-_LA_UNICA_TROPICAL.mp3' → 'asesina_de_amor_-_la_unica_tropical.mp3'
+2025-08-14 13:50:41,373 - INFO - 📝 Renombrado: 'Agua_Marina_-_Como_hare_para_Olvidarte_En_Vivo.mp3' → 'agua_marina_-_como_hare_para_olvidarte_en_vivo.mp3'
+2025-08-14 13:50:41,373 - INFO - 📝 Renombrado: 'DESTROZASTE_MI_ALMA_-_LA_UNICA_TROPICAL_DIA_DEL_AMOR_-_HUARALINO.mp3' → 'destrozaste_mi_alma_-_la_unica_tropical_dia_del_amor_-_huaralino.mp3'
+2025-08-14 13:50:41,374 - INFO - 📝 Renombrado: 'No_quiero_estar_solo_-_La_unica_tropical_2016.mp3' → 'no_quiero_estar_solo_-_la_unica_tropical_2016.mp3'
+2025-08-14 13:50:41,376 - INFO - 📝 Renombrado: 'DE_LOS_BESOS_QUE_TE_DI_-_LA_UNICA_TROPICAL.mp3' → 'de_los_besos_que_te_di_-_la_unica_tropical.mp3'
+2025-08-14 13:50:41,377 - INFO - 📝 Renombrado: 'Armonia_10_de_Walther_Lozada_-_Veneno_Para_Olvidar.mp3' → 'armonia_10_de_walther_lozada_-_veneno_para_olvidar.mp3'
+2025-08-14 13:50:41,377 - INFO - 📝 Renombrado: 'Quise_Morir.mp3' → 'quise_morir.mp3'
+2025-08-14 13:50:41,378 - INFO - 📝 Renombrado: 'LA_UNICA_TROPICAL_SE_SUPONE.mp3' → 'la_unica_tropical_se_supone.mp3'
+2025-08-14 13:50:41,379 - INFO - 📝 Renombrado: 'Agua_Marina_-_Vive_sin_Mi_En_Vivo.mp3' → 'agua_marina_-_vive_sin_mi_en_vivo.mp3'
+2025-08-14 13:50:41,379 - INFO - 📝 Renombrado: 'Mi_Corazon_Sufrido.mp3' → 'mi_corazon_sufrido.mp3'
+2025-08-14 13:50:41,380 - INFO - 📝 Renombrado: 'Agua_Marina_-_Paloma_Ajena_En_Vivo_OFICIAL.mp3' → 'agua_marina_-_paloma_ajena_en_vivo_oficial.mp3'
+2025-08-14 13:50:41,380 - INFO - 📝 Renombrado: 'MI_TRISTE_VIDA_-_CORAZON_SERRANO.mp3' → 'mi_triste_vida_-_corazon_serrano.mp3'
+2025-08-14 13:50:41,380 - INFO - 📝 Renombrado: 'Amor_Ilegal_-_La_Unica_Tropical_Concierto_En_Vivo.mp3' → 'amor_ilegal_-_la_unica_tropical_concierto_en_vivo.mp3'
+2025-08-14 13:50:41,381 - INFO - 📝 Renombrado: 'Armonia_10_-_Lagrima_por_lagrima_Vibra_Peru_En_Vivo.mp3' → 'armonia_10_-_lagrima_por_lagrima_vibra_peru_en_vivo.mp3'
+2025-08-14 13:50:41,381 - INFO - 📝 Renombrado: 'ARMONIA_10___POR_DINERO_O_POR_AMOR_-_AMOR_AUSENTE_PERCY_CHAPONAY___EN_CHIMBOTE_2013_V._ORIGINAL.mp3' → 'armonia_10___por_dinero_o_por_amor_-_amor_ausente_percy_chaponay___en_chimbote_2013_v._original.mp3'
+2025-08-14 13:50:41,381 - INFO - 📝 Renombrado: 'PARTIDO_EN_DOS_-_LA_UNICA_TROPICAL_2024.mp3' → 'partido_en_dos_-_la_unica_tropical_2024.mp3'
+2025-08-14 13:50:41,382 - INFO - 📝 Renombrado: 'Armonia_10_de_Walther_Lozada_-_Quiero_Recordar.mp3' → 'armonia_10_de_walther_lozada_-_quiero_recordar.mp3'
+2025-08-14 13:50:41,382 - INFO - 📝 Renombrado: 'GRUPO_VIENTO_-_Angel_En_vivo.mp3' → 'grupo_viento_-_angel_en_vivo.mp3'
+2025-08-14 13:50:41,382 - INFO - 📝 Renombrado: 'CUANDO_PODRE_OLVIDARTE_-_LA_UNICA_TROPICAL_2013_HD_-_ANIVERSARIO.mp3' → 'cuando_podre_olvidarte_-_la_unica_tropical_2013_hd_-_aniversario.mp3'
+2025-08-14 13:50:41,383 - INFO - 📝 Renombrado: 'Si_Esta_Casa_Hablara_-_La_Unica_Tropical_Piura_4k_2018.mp3' → 'si_esta_casa_hablara_-_la_unica_tropical_piura_4k_2018.mp3'
+2025-08-14 13:50:41,383 - INFO - 📝 Renombrado: 'Cama_y_mesa_En_Vivo_Victor_Romero_y_Orquesta.mp3' → 'cama_y_mesa_en_vivo_victor_romero_y_orquesta.mp3'
+2025-08-14 13:50:41,384 - INFO - 📝 Renombrado: 'Cervecero.mp3' → 'cervecero.mp3'
+2025-08-14 13:50:41,384 - INFO - 📝 Renombrado: 'Lloro_y_Canto.mp3' → 'lloro_y_canto.mp3'
+2025-08-14 13:50:41,384 - INFO - 📝 Renombrado: 'TE_BURLASTE_DE_MI_-_LA_UNICA_TROPICAL_CONCIERTO_2018.mp3' → 'te_burlaste_de_mi_-_la_unica_tropical_concierto_2018.mp3'
+2025-08-14 13:50:41,385 - INFO - 📝 Renombrado: 'TU_POETA_-_LA_UNICA_TROPICAL_PRIMICIA_2013_PLAYA_CHULLIYACHI.mp3' → 'tu_poeta_-_la_unica_tropical_primicia_2013_playa_chulliyachi.mp3'
+2025-08-14 13:50:41,385 - INFO - 📝 Renombrado: 'Gracias.mp3' → 'gracias.mp3'
+2025-08-14 13:50:41,386 - INFO - 📝 Renombrado: 'DEJAME-_ARMONIA_10.mp3' → 'dejame-_armonia_10.mp3'
+2025-08-14 13:50:41,386 - INFO - 📝 Renombrado: 'Herido_Corazon.mp3' → 'herido_corazon.mp3'
+2025-08-14 13:50:41,386 - INFO - 📝 Renombrado: 'Me_tiraste_al_mar_La_unica_tropical_-_Mackley_Producciones_concierto_en_Lima_huaralino_2018.mp3' → 'me_tiraste_al_mar_la_unica_tropical_-_mackley_producciones_concierto_en_lima_huaralino_2018.mp3'
+2025-08-14 13:50:41,387 - INFO - 📝 Renombrado: 'Manos_De_Tijera_-_Jeinson_Manuel_y_Orquesta_En_Vivo_Desde_Constanzo_Callao_2023_@jeinsonmanuel.mp3' → 'manos_de_tijera_-_jeinson_manuel_y_orquesta_en_vivo_desde_constanzo_callao_2023_@jeinsonmanuel.mp3'
+2025-08-14 13:50:41,387 - INFO - 📝 Renombrado: 'CUAL_ADIOS_-_DOS_LAGRIMAS_-_MI_PRIMER_AMOR_-_LA_UNICA_TROPICAL_SIN_FRONTERAS_2018.mp3' → 'cual_adios_-_dos_lagrimas_-_mi_primer_amor_-_la_unica_tropical_sin_fronteras_2018.mp3'
+2025-08-14 13:50:41,388 - INFO - 📝 Renombrado: 'NO_VOY_A_MORIR_-_LA_UNICA_TROPICAL_SESION_EN_VIVO.mp3' → 'no_voy_a_morir_-_la_unica_tropical_sesion_en_vivo.mp3'
+2025-08-14 13:50:41,388 - INFO - 📝 Renombrado: 'Cana_Brava_Adios_Amor.mp3' → 'cana_brava_adios_amor.mp3'
+2025-08-14 13:50:41,388 - INFO - 📝 Renombrado: 'Mix_Marejada_-_La_Unica_Tropical_Concierto_2022.mp3' → 'mix_marejada_-_la_unica_tropical_concierto_2022.mp3'
+2025-08-14 13:50:41,389 - INFO - 📝 Renombrado: 'Armonia_10_de_Walther_Lozada_-_El_triste.mp3' → 'armonia_10_de_walther_lozada_-_el_triste.mp3'
+2025-08-14 13:50:41,389 - INFO - 📝 Renombrado: 'La_Quiero_Olvidar.mp3' → 'la_quiero_olvidar.mp3'
+2025-08-14 13:50:41,390 - INFO - 📝 Renombrado: 'El_Intruso_-_La_Unica_Tropical_Video_oficial.mp3' → 'el_intruso_-_la_unica_tropical_video_oficial.mp3'
+2025-08-14 13:50:41,390 - INFO - 📝 Renombrado: 'Una_Aventura_Mas.mp3' → 'una_aventura_mas.mp3'
+2025-08-14 13:50:41,390 - INFO - 📝 Renombrado: 'Y_ME_HACE_LLORAR_-_LA_UNICA_TROPICAL.mp3' → 'y_me_hace_llorar_-_la_unica_tropical.mp3'
+2025-08-14 13:50:41,391 - INFO - 📝 Renombrado: 'YA_NO_TE_BUSCARE_-_LA_UNICA_TROPICAL.mp3' → 'ya_no_te_buscare_-_la_unica_tropical.mp3'
+2025-08-14 13:50:41,391 - INFO - 📝 Renombrado: 'La_Bella_Luz_-_Disjockey_Videoclip_Oficial.mp3' → 'la_bella_luz_-_disjockey_videoclip_oficial.mp3'
+2025-08-14 13:50:41,392 - INFO - 📝 Renombrado: 'Bombas_En_El_Corazon_-_Players_de_Chulucanas_I_En_Vivo.mp3' → 'bombas_en_el_corazon_-_players_de_chulucanas_i_en_vivo.mp3'
+2025-08-14 13:50:41,393 - INFO - 📝 Renombrado: 'Agua_Marina_-_Nuestro_Amor_Murio_En_Vivo.mp3' → 'agua_marina_-_nuestro_amor_murio_en_vivo.mp3'
+2025-08-14 13:50:41,393 - INFO - 📝 Renombrado: 'PROMESAS_DE_AMOR_-_GRUPO_VIENTO_EN_VIVO.mp3' → 'promesas_de_amor_-_grupo_viento_en_vivo.mp3'
+2025-08-14 13:50:41,394 - INFO - 📝 Renombrado: 'Ya_no_quiero_llorar_letra_Armonia_10.mp3' → 'ya_no_quiero_llorar_letra_armonia_10.mp3'
+2025-08-14 13:50:41,394 - INFO - 📝 Renombrado: 'SOLO_-_ARMONIA_10.mp3' → 'solo_-_armonia_10.mp3'
+2025-08-14 13:50:41,394 - INFO - ✓ Se renombraron 75 archivos
+2025-08-14 13:50:41,394 - INFO -   • Mix_Mi_Vecina_-_Liz_Garay_y_Orquesta.mp3 → mix_mi_vecina_-_liz_garay_y_orquesta.mp3
+2025-08-14 13:50:41,394 - INFO -   • Punto_de_Partida_-_Caribenos_48_ANOS_En_Vivo.mp3 → punto_de_partida_-_caribenos_48_anos_en_vivo.mp3
+2025-08-14 13:50:41,394 - INFO -   • Debo_Ser_Una_Idiota_Armonia_10.mp3 → debo_ser_una_idiota_armonia_10.mp3
+2025-08-14 13:50:41,394 - INFO -   • Parranda_5_-_Los_4_De_La_Cumbia.mp3 → parranda_5_-_los_4_de_la_cumbia.mp3
+2025-08-14 13:50:41,394 - INFO -   • NO_QUIERO_ESTAR_SOLO_-_LA_UNICA_TROPICAL_VIDEOCLIP.mp3 → no_quiero_estar_solo_-_la_unica_tropical_videoclip.mp3
+2025-08-14 13:50:41,394 - INFO -   • MI_PRIMER_AMOR_-_LA_UNICA_TROPICAL_SESION_EN_VIVO.mp3 → mi_primer_amor_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 13:50:41,394 - INFO -   • TRAICIONERA_-_LA_UNICA_TROPICAL_SESION_EN_VIVO.mp3 → traicionera_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 13:50:41,394 - INFO -   • COMO_TE_OLVIDO_-_DANITZA_Y_SUS_AMIGOS_THAMARA_GOMEZ.mp3 → como_te_olvido_-_danitza_y_sus_amigos_thamara_gomez.mp3
+2025-08-14 13:50:41,394 - INFO -   • Esta_Vez_Me_Enamore.mp3 → esta_vez_me_enamore.mp3
+2025-08-14 13:50:41,395 - INFO -   • Grupo_5_-_Mix_Shapis_Movistar_Arena_Chile.mp3 → grupo_5_-_mix_shapis_movistar_arena_chile.mp3
+2025-08-14 13:50:41,395 - INFO -   • APRENDERE_-_CORAZON_SERRANO_VIDEO_CLIP_OFICIAL.mp3 → aprendere_-_corazon_serrano_video_clip_oficial.mp3
+2025-08-14 13:50:41,395 - INFO -   • Tomar_para_Olvidar_Version_con_Ernesto_Pimentel.mp3 → tomar_para_olvidar_version_con_ernesto_pimentel.mp3
+2025-08-14 13:50:41,395 - INFO -   • TU_NOMBRE_-_LA_UNICA_TROPICAL_VIDEOCLIP.mp3 → tu_nombre_-_la_unica_tropical_videoclip.mp3
+2025-08-14 13:50:41,395 - INFO -   • Perdidos_-_La_Unica_Tropical_Ft_Amy_Gutierrez_26_Aniversario.mp3 → perdidos_-_la_unica_tropical_ft_amy_gutierrez_26_aniversario.mp3
+2025-08-14 13:50:41,395 - INFO -   • Agua_Marina_-_Ni_Perdon_Ni_Olvido_En_Vivo.mp3 → agua_marina_-_ni_perdon_ni_olvido_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • Sal_de_mi_vida_-_La_Unica_Tropical_Video_Oficial.mp3 → sal_de_mi_vida_-_la_unica_tropical_video_oficial.mp3
+2025-08-14 13:50:41,395 - INFO -   • Corazon_Serrano_-_Lo_Siento_En_Vivo.mp3 → corazon_serrano_-_lo_siento_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • Tattoo_-_La_Unica_Tropical_Sesion_en_Vivo.mp3 → tattoo_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • Mix_Ella_mintio_-_La_unica_tropical_EN_VIVO_4K.mp3 → mix_ella_mintio_-_la_unica_tropical_en_vivo_4k.mp3
+2025-08-14 13:50:41,395 - INFO -   • Acabame.mp3 → acabame.mp3
+2025-08-14 13:50:41,395 - INFO -   • Armonia_10_de_Walther_Lozada_-_Mi_Mundo_sin_ella.mp3 → armonia_10_de_walther_lozada_-_mi_mundo_sin_ella.mp3
+2025-08-14 13:50:41,395 - INFO -   • GOLPES_EN_EL_CORAZON_-_DANITZA_Y_SUS_AMIGOS_JORGE_CHAPA.mp3 → golpes_en_el_corazon_-_danitza_y_sus_amigos_jorge_chapa.mp3
+2025-08-14 13:50:41,395 - INFO -   • TU_NOMBRE_-_LA_UNICA_TROPICAL_EN_VIVO.mp3 → tu_nombre_-_la_unica_tropical_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • ARMONIA_10___SERRANA_PERCY_CHAPONAY___EN_SANTA_2012___VIDEO_ORIGINAL.mp3 → armonia_10___serrana_percy_chaponay___en_santa_2012___video_original.mp3
+2025-08-14 13:50:41,395 - INFO -   • Armonia_10_-_Cantinero_de_Piura_Infopesa_Canta_-_Percy_Chaponay.mp3 → armonia_10_-_cantinero_de_piura_infopesa_canta_-_percy_chaponay.mp3
+2025-08-14 13:50:41,395 - INFO -   • Venganza.mp3 → venganza.mp3
+2025-08-14 13:50:41,395 - INFO -   • Agua_Marina_-_Perdiste_Tu_Lugar_En_Vivo.mp3 → agua_marina_-_perdiste_tu_lugar_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • Pero_No_Puedo_Vivir_Sin_Ti.mp3 → pero_no_puedo_vivir_sin_ti.mp3
+2025-08-14 13:50:41,395 - INFO -   • La_Duda.mp3 → la_duda.mp3
+2025-08-14 13:50:41,395 - INFO -   • ASESINA_DE_AMOR_-_LA_UNICA_TROPICAL.mp3 → asesina_de_amor_-_la_unica_tropical.mp3
+2025-08-14 13:50:41,395 - INFO -   • Agua_Marina_-_Como_hare_para_Olvidarte_En_Vivo.mp3 → agua_marina_-_como_hare_para_olvidarte_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • DESTROZASTE_MI_ALMA_-_LA_UNICA_TROPICAL_DIA_DEL_AMOR_-_HUARALINO.mp3 → destrozaste_mi_alma_-_la_unica_tropical_dia_del_amor_-_huaralino.mp3
+2025-08-14 13:50:41,395 - INFO -   • No_quiero_estar_solo_-_La_unica_tropical_2016.mp3 → no_quiero_estar_solo_-_la_unica_tropical_2016.mp3
+2025-08-14 13:50:41,395 - INFO -   • DE_LOS_BESOS_QUE_TE_DI_-_LA_UNICA_TROPICAL.mp3 → de_los_besos_que_te_di_-_la_unica_tropical.mp3
+2025-08-14 13:50:41,395 - INFO -   • Armonia_10_de_Walther_Lozada_-_Veneno_Para_Olvidar.mp3 → armonia_10_de_walther_lozada_-_veneno_para_olvidar.mp3
+2025-08-14 13:50:41,395 - INFO -   • Quise_Morir.mp3 → quise_morir.mp3
+2025-08-14 13:50:41,395 - INFO -   • LA_UNICA_TROPICAL_SE_SUPONE.mp3 → la_unica_tropical_se_supone.mp3
+2025-08-14 13:50:41,395 - INFO -   • Agua_Marina_-_Vive_sin_Mi_En_Vivo.mp3 → agua_marina_-_vive_sin_mi_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • Mi_Corazon_Sufrido.mp3 → mi_corazon_sufrido.mp3
+2025-08-14 13:50:41,395 - INFO -   • Agua_Marina_-_Paloma_Ajena_En_Vivo_OFICIAL.mp3 → agua_marina_-_paloma_ajena_en_vivo_oficial.mp3
+2025-08-14 13:50:41,395 - INFO -   • MI_TRISTE_VIDA_-_CORAZON_SERRANO.mp3 → mi_triste_vida_-_corazon_serrano.mp3
+2025-08-14 13:50:41,395 - INFO -   • Amor_Ilegal_-_La_Unica_Tropical_Concierto_En_Vivo.mp3 → amor_ilegal_-_la_unica_tropical_concierto_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • Armonia_10_-_Lagrima_por_lagrima_Vibra_Peru_En_Vivo.mp3 → armonia_10_-_lagrima_por_lagrima_vibra_peru_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • ARMONIA_10___POR_DINERO_O_POR_AMOR_-_AMOR_AUSENTE_PERCY_CHAPONAY___EN_CHIMBOTE_2013_V._ORIGINAL.mp3 → armonia_10___por_dinero_o_por_amor_-_amor_ausente_percy_chaponay___en_chimbote_2013_v._original.mp3
+2025-08-14 13:50:41,395 - INFO -   • PARTIDO_EN_DOS_-_LA_UNICA_TROPICAL_2024.mp3 → partido_en_dos_-_la_unica_tropical_2024.mp3
+2025-08-14 13:50:41,395 - INFO -   • Armonia_10_de_Walther_Lozada_-_Quiero_Recordar.mp3 → armonia_10_de_walther_lozada_-_quiero_recordar.mp3
+2025-08-14 13:50:41,395 - INFO -   • GRUPO_VIENTO_-_Angel_En_vivo.mp3 → grupo_viento_-_angel_en_vivo.mp3
+2025-08-14 13:50:41,395 - INFO -   • CUANDO_PODRE_OLVIDARTE_-_LA_UNICA_TROPICAL_2013_HD_-_ANIVERSARIO.mp3 → cuando_podre_olvidarte_-_la_unica_tropical_2013_hd_-_aniversario.mp3
+2025-08-14 13:50:41,395 - INFO -   • Si_Esta_Casa_Hablara_-_La_Unica_Tropical_Piura_4k_2018.mp3 → si_esta_casa_hablara_-_la_unica_tropical_piura_4k_2018.mp3
+2025-08-14 13:50:41,395 - INFO -   • Cama_y_mesa_En_Vivo_Victor_Romero_y_Orquesta.mp3 → cama_y_mesa_en_vivo_victor_romero_y_orquesta.mp3
+2025-08-14 13:50:41,395 - INFO -   • Cervecero.mp3 → cervecero.mp3
+2025-08-14 13:50:41,395 - INFO -   • Lloro_y_Canto.mp3 → lloro_y_canto.mp3
+2025-08-14 13:50:41,395 - INFO -   • TE_BURLASTE_DE_MI_-_LA_UNICA_TROPICAL_CONCIERTO_2018.mp3 → te_burlaste_de_mi_-_la_unica_tropical_concierto_2018.mp3
+2025-08-14 13:50:41,395 - INFO -   • TU_POETA_-_LA_UNICA_TROPICAL_PRIMICIA_2013_PLAYA_CHULLIYACHI.mp3 → tu_poeta_-_la_unica_tropical_primicia_2013_playa_chulliyachi.mp3
+2025-08-14 13:50:41,395 - INFO -   • Gracias.mp3 → gracias.mp3
+2025-08-14 13:50:41,395 - INFO -   • DEJAME-_ARMONIA_10.mp3 → dejame-_armonia_10.mp3
+2025-08-14 13:50:41,395 - INFO -   • Herido_Corazon.mp3 → herido_corazon.mp3
+2025-08-14 13:50:41,396 - INFO -   • Me_tiraste_al_mar_La_unica_tropical_-_Mackley_Producciones_concierto_en_Lima_huaralino_2018.mp3 → me_tiraste_al_mar_la_unica_tropical_-_mackley_producciones_concierto_en_lima_huaralino_2018.mp3
+2025-08-14 13:50:41,396 - INFO -   • Manos_De_Tijera_-_Jeinson_Manuel_y_Orquesta_En_Vivo_Desde_Constanzo_Callao_2023_@jeinsonmanuel.mp3 → manos_de_tijera_-_jeinson_manuel_y_orquesta_en_vivo_desde_constanzo_callao_2023_@jeinsonmanuel.mp3
+2025-08-14 13:50:41,396 - INFO -   • CUAL_ADIOS_-_DOS_LAGRIMAS_-_MI_PRIMER_AMOR_-_LA_UNICA_TROPICAL_SIN_FRONTERAS_2018.mp3 → cual_adios_-_dos_lagrimas_-_mi_primer_amor_-_la_unica_tropical_sin_fronteras_2018.mp3
+2025-08-14 13:50:41,396 - INFO -   • NO_VOY_A_MORIR_-_LA_UNICA_TROPICAL_SESION_EN_VIVO.mp3 → no_voy_a_morir_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 13:50:41,396 - INFO -   • Cana_Brava_Adios_Amor.mp3 → cana_brava_adios_amor.mp3
+2025-08-14 13:50:41,396 - INFO -   • Mix_Marejada_-_La_Unica_Tropical_Concierto_2022.mp3 → mix_marejada_-_la_unica_tropical_concierto_2022.mp3
+2025-08-14 13:50:41,396 - INFO -   • Armonia_10_de_Walther_Lozada_-_El_triste.mp3 → armonia_10_de_walther_lozada_-_el_triste.mp3
+2025-08-14 13:50:41,396 - INFO -   • La_Quiero_Olvidar.mp3 → la_quiero_olvidar.mp3
+2025-08-14 13:50:41,396 - INFO -   • El_Intruso_-_La_Unica_Tropical_Video_oficial.mp3 → el_intruso_-_la_unica_tropical_video_oficial.mp3
+2025-08-14 13:50:41,396 - INFO -   • Una_Aventura_Mas.mp3 → una_aventura_mas.mp3
+2025-08-14 13:50:41,396 - INFO -   • Y_ME_HACE_LLORAR_-_LA_UNICA_TROPICAL.mp3 → y_me_hace_llorar_-_la_unica_tropical.mp3
+2025-08-14 13:50:41,396 - INFO -   • YA_NO_TE_BUSCARE_-_LA_UNICA_TROPICAL.mp3 → ya_no_te_buscare_-_la_unica_tropical.mp3
+2025-08-14 13:50:41,396 - INFO -   • La_Bella_Luz_-_Disjockey_Videoclip_Oficial.mp3 → la_bella_luz_-_disjockey_videoclip_oficial.mp3
+2025-08-14 13:50:41,396 - INFO -   • Bombas_En_El_Corazon_-_Players_de_Chulucanas_I_En_Vivo.mp3 → bombas_en_el_corazon_-_players_de_chulucanas_i_en_vivo.mp3
+2025-08-14 13:50:41,396 - INFO -   • Agua_Marina_-_Nuestro_Amor_Murio_En_Vivo.mp3 → agua_marina_-_nuestro_amor_murio_en_vivo.mp3
+2025-08-14 13:50:41,396 - INFO -   • PROMESAS_DE_AMOR_-_GRUPO_VIENTO_EN_VIVO.mp3 → promesas_de_amor_-_grupo_viento_en_vivo.mp3
+2025-08-14 13:50:41,396 - INFO -   • Ya_no_quiero_llorar_letra_Armonia_10.mp3 → ya_no_quiero_llorar_letra_armonia_10.mp3
+2025-08-14 13:50:41,396 - INFO -   • SOLO_-_ARMONIA_10.mp3 → solo_-_armonia_10.mp3
+2025-08-14 13:50:41,397 - INFO - 
+=== INICIANDO PROCESAMIENTO ===
+2025-08-14 13:50:41,397 - INFO - Encontrados 75 archivos de audio para procesar
+2025-08-14 13:50:41,397 - INFO - Directorio vocals: /Users/heyner.rivas/Documents/musica/output/vocals
+2025-08-14 13:50:41,397 - INFO - Directorio instrumental: /Users/heyner.rivas/Documents/musica/output/instrumental
+2025-08-14 13:50:41,397 - INFO - 
+--- Procesando archivo 1/75 ---
+2025-08-14 13:50:41,399 - INFO - Procesando: mix_mi_vecina_-_liz_garay_y_orquesta.mp3
+2025-08-14 13:50:41,399 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 13:50:41,399 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/mix_mi_vecina_-_liz_garay_y_orquesta.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 13:50:41,399 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 13:50:41,399 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 13:50:41,399 - DEBUG - Running in CPU mode
+2025-08-14 13:50:41,399 - DEBUG - Reading model settings...
+2025-08-14 13:50:41,424 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 13:50:41,431 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 13:50:41,431 - DEBUG - Loading model...
+2025-08-14 13:50:41,494 - INFO - Running inference...
+2025-08-14 13:50:52,091 - INFO - Demixing...
+2025-08-14 13:54:43,207 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.345519781112671
+2025-08-14 13:54:43,207 - DEBUG - The result was normalized.
+2025-08-14 13:54:46,596 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 13:54:46,596 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.2708394527435303
+2025-08-14 13:54:46,596 - DEBUG - The result was normalized.
+2025-08-14 13:54:46,626 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 13:54:46,645 - DEBUG - Normalization Set True: Mixture - Max:1.2398433685302734
+2025-08-14 13:54:46,669 - INFO - Saving Instrumental stem...
+2025-08-14 13:54:46,881 - INFO - Saving Vocals stem...
+2025-08-14 13:54:47,149 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/mix_mi_vecina_-_liz_garay_y_orquesta_instrumental.wav
+2025-08-14 13:54:47,166 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/mix_mi_vecina_-_liz_garay_y_orquesta_vocals.wav
+2025-08-14 13:54:47,166 - INFO - ✓ Separación completada exitosamente para: mix_mi_vecina_-_liz_garay_y_orquesta.mp3
+2025-08-14 13:54:47,213 - INFO - ✓ Archivo movido a backup: mix_mi_vecina_-_liz_garay_y_orquesta.mp3
+2025-08-14 13:54:47,213 - INFO - 
+--- Procesando archivo 2/75 ---
+2025-08-14 13:54:47,213 - INFO - Procesando: punto_de_partida_-_caribenos_48_anos_en_vivo.mp3
+2025-08-14 13:54:47,213 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 13:54:47,214 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/punto_de_partida_-_caribenos_48_anos_en_vivo.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 13:54:47,214 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 13:54:47,214 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 13:54:47,214 - DEBUG - Running in CPU mode
+2025-08-14 13:54:47,214 - DEBUG - Reading model settings...
+2025-08-14 13:54:47,231 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 13:54:47,233 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 13:54:47,233 - DEBUG - Loading model...
+2025-08-14 13:54:47,279 - INFO - Running inference...
+2025-08-14 13:54:52,682 - INFO - Demixing...
+2025-08-14 13:56:55,068 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.3529274463653564
+2025-08-14 13:56:55,069 - DEBUG - The result was normalized.
+2025-08-14 13:56:56,952 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 13:56:56,952 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.2522648572921753
+2025-08-14 13:56:56,952 - DEBUG - The result was normalized.
+2025-08-14 13:56:56,965 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 13:56:56,974 - DEBUG - Normalization Set True: Mixture - Max:1.221721887588501
+2025-08-14 13:56:56,985 - INFO - Saving Instrumental stem...
+2025-08-14 13:56:57,098 - INFO - Saving Vocals stem...
+2025-08-14 13:56:57,246 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/punto_de_partida_-_caribenos_48_anos_en_vivo_instrumental.wav
+2025-08-14 13:56:57,255 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/punto_de_partida_-_caribenos_48_anos_en_vivo_vocals.wav
+2025-08-14 13:56:57,255 - INFO - ✓ Separación completada exitosamente para: punto_de_partida_-_caribenos_48_anos_en_vivo.mp3
+2025-08-14 13:56:57,294 - INFO - ✓ Archivo movido a backup: punto_de_partida_-_caribenos_48_anos_en_vivo.mp3
+2025-08-14 13:56:57,294 - INFO - 
+--- Procesando archivo 3/75 ---
+2025-08-14 13:56:57,294 - INFO - Procesando: debo_ser_una_idiota_armonia_10.mp3
+2025-08-14 13:56:57,295 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 13:56:57,295 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/debo_ser_una_idiota_armonia_10.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 13:56:57,295 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 13:56:57,295 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 13:56:57,295 - DEBUG - Running in CPU mode
+2025-08-14 13:56:57,295 - DEBUG - Reading model settings...
+2025-08-14 13:56:57,312 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 13:56:57,314 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 13:56:57,314 - DEBUG - Loading model...
+2025-08-14 13:56:57,355 - INFO - Running inference...
+2025-08-14 13:57:03,077 - INFO - Demixing...
+2025-08-14 13:59:52,109 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.859667181968689
+2025-08-14 13:59:54,036 - DEBUG - Normalization Set True: Input not above threshold for clipping. Max:0.8811588287353516
+2025-08-14 13:59:54,043 - DEBUG - Normalization Set True: Primary source - Max:0.8811588287353516
+2025-08-14 13:59:54,053 - DEBUG - Normalization Set True: Mixture - Max:0.9124851822853088
+2025-08-14 13:59:54,065 - INFO - Saving Instrumental stem...
+2025-08-14 13:59:54,187 - INFO - Saving Vocals stem...
+2025-08-14 13:59:54,346 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/debo_ser_una_idiota_armonia_10_instrumental.wav
+2025-08-14 13:59:54,356 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/debo_ser_una_idiota_armonia_10_vocals.wav
+2025-08-14 13:59:54,356 - INFO - ✓ Separación completada exitosamente para: debo_ser_una_idiota_armonia_10.mp3
+2025-08-14 13:59:54,389 - INFO - ✓ Archivo movido a backup: debo_ser_una_idiota_armonia_10.mp3
+2025-08-14 13:59:54,389 - INFO - 
+--- Procesando archivo 4/75 ---
+2025-08-14 13:59:54,390 - INFO - Procesando: parranda_5_-_los_4_de_la_cumbia.mp3
+2025-08-14 13:59:54,390 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 13:59:54,391 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/parranda_5_-_los_4_de_la_cumbia.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 13:59:54,391 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 13:59:54,391 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 13:59:54,391 - DEBUG - Running in CPU mode
+2025-08-14 13:59:54,391 - DEBUG - Reading model settings...
+2025-08-14 13:59:54,408 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 13:59:54,409 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 13:59:54,409 - DEBUG - Loading model...
+2025-08-14 13:59:54,452 - INFO - Running inference...
+2025-08-14 14:00:07,475 - INFO - Demixing...
+2025-08-14 14:06:52,944 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.0710338354110718
+2025-08-14 14:06:52,945 - DEBUG - The result was normalized.
+2025-08-14 14:06:57,385 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:06:57,385 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.0874159336090088
+2025-08-14 14:06:57,385 - DEBUG - The result was normalized.
+2025-08-14 14:06:57,419 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:06:57,443 - DEBUG - Normalization Set True: Mixture - Max:1.0608936548233032
+2025-08-14 14:06:57,471 - INFO - Saving Instrumental stem...
+2025-08-14 14:06:57,766 - INFO - Saving Vocals stem...
+2025-08-14 14:06:58,114 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/parranda_5_-_los_4_de_la_cumbia_instrumental.wav
+2025-08-14 14:06:58,137 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/parranda_5_-_los_4_de_la_cumbia_vocals.wav
+2025-08-14 14:06:58,137 - INFO - ✓ Separación completada exitosamente para: parranda_5_-_los_4_de_la_cumbia.mp3
+2025-08-14 14:06:58,172 - INFO - ✓ Archivo movido a backup: parranda_5_-_los_4_de_la_cumbia.mp3
+2025-08-14 14:06:58,172 - INFO - 
+--- Procesando archivo 5/75 ---
+2025-08-14 14:06:58,172 - INFO - Procesando: no_quiero_estar_solo_-_la_unica_tropical_videoclip.mp3
+2025-08-14 14:06:58,173 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:06:58,173 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/no_quiero_estar_solo_-_la_unica_tropical_videoclip.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:06:58,173 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:06:58,173 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:06:58,173 - DEBUG - Running in CPU mode
+2025-08-14 14:06:58,173 - DEBUG - Reading model settings...
+2025-08-14 14:06:58,194 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:06:58,195 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:06:58,195 - DEBUG - Loading model...
+2025-08-14 14:06:58,239 - INFO - Running inference...
+2025-08-14 14:07:03,593 - INFO - Demixing...
+2025-08-14 14:09:12,915 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.213067650794983
+2025-08-14 14:09:12,916 - DEBUG - The result was normalized.
+2025-08-14 14:09:14,790 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:09:14,790 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.2086730003356934
+2025-08-14 14:09:14,790 - DEBUG - The result was normalized.
+2025-08-14 14:09:14,805 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:09:14,817 - DEBUG - Normalization Set True: Mixture - Max:1.179193139076233
+2025-08-14 14:09:14,828 - INFO - Saving Instrumental stem...
+2025-08-14 14:09:14,947 - INFO - Saving Vocals stem...
+2025-08-14 14:09:15,106 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/no_quiero_estar_solo_-_la_unica_tropical_videoclip_instrumental.wav
+2025-08-14 14:09:15,115 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/no_quiero_estar_solo_-_la_unica_tropical_videoclip_vocals.wav
+2025-08-14 14:09:15,115 - INFO - ✓ Separación completada exitosamente para: no_quiero_estar_solo_-_la_unica_tropical_videoclip.mp3
+2025-08-14 14:09:15,155 - INFO - ✓ Archivo movido a backup: no_quiero_estar_solo_-_la_unica_tropical_videoclip.mp3
+2025-08-14 14:09:15,155 - INFO - 
+--- Procesando archivo 6/75 ---
+2025-08-14 14:09:15,155 - INFO - Procesando: mi_primer_amor_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 14:09:15,156 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:09:15,156 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/mi_primer_amor_-_la_unica_tropical_sesion_en_vivo.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:09:15,156 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:09:15,156 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:09:15,156 - DEBUG - Running in CPU mode
+2025-08-14 14:09:15,156 - DEBUG - Reading model settings...
+2025-08-14 14:09:15,174 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:09:15,175 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:09:15,175 - DEBUG - Loading model...
+2025-08-14 14:09:15,218 - INFO - Running inference...
+2025-08-14 14:09:19,942 - INFO - Demixing...
+2025-08-14 14:11:11,253 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.1905466318130493
+2025-08-14 14:11:11,253 - DEBUG - The result was normalized.
+2025-08-14 14:11:12,880 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:11:12,880 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.2891733646392822
+2025-08-14 14:11:12,880 - DEBUG - The result was normalized.
+2025-08-14 14:11:12,892 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:11:12,900 - DEBUG - Normalization Set True: Mixture - Max:1.2577301263809204
+2025-08-14 14:11:12,909 - INFO - Saving Instrumental stem...
+2025-08-14 14:11:13,014 - INFO - Saving Vocals stem...
+2025-08-14 14:11:13,154 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/mi_primer_amor_-_la_unica_tropical_sesion_en_vivo_instrumental.wav
+2025-08-14 14:11:13,162 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/mi_primer_amor_-_la_unica_tropical_sesion_en_vivo_vocals.wav
+2025-08-14 14:11:13,162 - INFO - ✓ Separación completada exitosamente para: mi_primer_amor_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 14:11:13,202 - INFO - ✓ Archivo movido a backup: mi_primer_amor_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 14:11:13,202 - INFO - 
+--- Procesando archivo 7/75 ---
+2025-08-14 14:11:13,202 - INFO - Procesando: traicionera_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 14:11:13,202 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:11:13,202 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/traicionera_-_la_unica_tropical_sesion_en_vivo.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:11:13,202 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:11:13,202 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:11:13,202 - DEBUG - Running in CPU mode
+2025-08-14 14:11:13,202 - DEBUG - Reading model settings...
+2025-08-14 14:11:13,220 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:11:13,222 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:11:13,222 - DEBUG - Loading model...
+2025-08-14 14:11:13,265 - INFO - Running inference...
+2025-08-14 14:11:19,492 - INFO - Demixing...
+2025-08-14 14:13:42,230 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.0902421474456787
+2025-08-14 14:13:42,230 - DEBUG - The result was normalized.
+2025-08-14 14:13:44,312 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:13:44,312 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.1419342756271362
+2025-08-14 14:13:44,312 - DEBUG - The result was normalized.
+2025-08-14 14:13:44,327 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:13:44,336 - DEBUG - Normalization Set True: Mixture - Max:1.1140822172164917
+2025-08-14 14:13:44,348 - INFO - Saving Instrumental stem...
+2025-08-14 14:13:44,480 - INFO - Saving Vocals stem...
+2025-08-14 14:13:44,650 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/traicionera_-_la_unica_tropical_sesion_en_vivo_instrumental.wav
+2025-08-14 14:13:44,661 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/traicionera_-_la_unica_tropical_sesion_en_vivo_vocals.wav
+2025-08-14 14:13:44,661 - INFO - ✓ Separación completada exitosamente para: traicionera_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 14:13:44,693 - INFO - ✓ Archivo movido a backup: traicionera_-_la_unica_tropical_sesion_en_vivo.mp3
+2025-08-14 14:13:44,693 - INFO - 
+--- Procesando archivo 8/75 ---
+2025-08-14 14:13:44,693 - INFO - Procesando: como_te_olvido_-_danitza_y_sus_amigos_thamara_gomez.mp3
+2025-08-14 14:13:44,694 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:13:44,694 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/como_te_olvido_-_danitza_y_sus_amigos_thamara_gomez.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:13:44,694 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:13:44,694 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:13:44,694 - DEBUG - Running in CPU mode
+2025-08-14 14:13:44,694 - DEBUG - Reading model settings...
+2025-08-14 14:13:44,712 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:13:44,713 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:13:44,713 - DEBUG - Loading model...
+2025-08-14 14:13:44,756 - INFO - Running inference...
+2025-08-14 14:13:49,809 - INFO - Demixing...
+2025-08-14 14:15:49,749 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.2268273830413818
+2025-08-14 14:15:49,750 - DEBUG - The result was normalized.
+2025-08-14 14:15:51,467 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:15:51,467 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.140300989151001
+2025-08-14 14:15:51,467 - DEBUG - The result was normalized.
+2025-08-14 14:15:51,479 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:15:51,485 - DEBUG - Normalization Set True: Mixture - Max:1.1124887466430664
+2025-08-14 14:15:51,494 - INFO - Saving Instrumental stem...
+2025-08-14 14:15:51,603 - INFO - Saving Vocals stem...
+2025-08-14 14:15:51,752 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/como_te_olvido_-_danitza_y_sus_amigos_thamara_gomez_instrumental.wav
+2025-08-14 14:15:51,761 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/como_te_olvido_-_danitza_y_sus_amigos_thamara_gomez_vocals.wav
+2025-08-14 14:15:51,761 - INFO - ✓ Separación completada exitosamente para: como_te_olvido_-_danitza_y_sus_amigos_thamara_gomez.mp3
+2025-08-14 14:15:51,792 - INFO - ✓ Archivo movido a backup: como_te_olvido_-_danitza_y_sus_amigos_thamara_gomez.mp3
+2025-08-14 14:15:51,793 - INFO - 
+--- Procesando archivo 9/75 ---
+2025-08-14 14:15:51,793 - INFO - Procesando: esta_vez_me_enamore.mp3
+2025-08-14 14:15:51,793 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:15:51,794 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/esta_vez_me_enamore.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:15:51,794 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:15:51,794 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:15:51,794 - DEBUG - Running in CPU mode
+2025-08-14 14:15:51,794 - DEBUG - Reading model settings...
+2025-08-14 14:15:51,811 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:15:51,812 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:15:51,812 - DEBUG - Loading model...
+2025-08-14 14:15:51,856 - INFO - Running inference...
+2025-08-14 14:15:57,207 - INFO - Demixing...
+2025-08-14 14:18:00,668 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.219369888305664
+2025-08-14 14:18:00,669 - DEBUG - The result was normalized.
+2025-08-14 14:18:02,462 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:18:02,462 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.2253568172454834
+2025-08-14 14:18:02,462 - DEBUG - The result was normalized.
+2025-08-14 14:18:02,474 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:18:02,481 - DEBUG - Normalization Set True: Mixture - Max:1.1954700946807861
+2025-08-14 14:18:02,490 - INFO - Saving Instrumental stem...
+2025-08-14 14:18:02,602 - INFO - Saving Vocals stem...
+2025-08-14 14:18:02,750 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/esta_vez_me_enamore_instrumental.wav
+2025-08-14 14:18:02,760 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/esta_vez_me_enamore_vocals.wav
+2025-08-14 14:18:02,760 - INFO - ✓ Separación completada exitosamente para: esta_vez_me_enamore.mp3
+2025-08-14 14:18:02,789 - INFO - ✓ Archivo movido a backup: esta_vez_me_enamore.mp3
+2025-08-14 14:18:02,789 - INFO - 
+--- Procesando archivo 10/75 ---
+2025-08-14 14:18:02,789 - INFO - Procesando: grupo_5_-_mix_shapis_movistar_arena_chile.mp3
+2025-08-14 14:18:02,790 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:18:02,790 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/grupo_5_-_mix_shapis_movistar_arena_chile.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:18:02,790 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:18:02,790 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:18:02,790 - DEBUG - Running in CPU mode
+2025-08-14 14:18:02,790 - DEBUG - Reading model settings...
+2025-08-14 14:18:02,807 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:18:02,808 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:18:02,808 - DEBUG - Loading model...
+2025-08-14 14:18:02,850 - INFO - Running inference...
+2025-08-14 14:18:08,754 - INFO - Demixing...
+2025-08-14 14:20:26,592 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.1900969743728638
+2025-08-14 14:20:26,593 - DEBUG - The result was normalized.
+2025-08-14 14:20:28,622 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:20:28,623 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.1680219173431396
+2025-08-14 14:20:28,623 - DEBUG - The result was normalized.
+2025-08-14 14:20:28,637 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:20:28,647 - DEBUG - Normalization Set True: Mixture - Max:1.1395336389541626
+2025-08-14 14:20:28,659 - INFO - Saving Instrumental stem...
+2025-08-14 14:20:28,799 - INFO - Saving Vocals stem...
+2025-08-14 14:20:28,977 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/grupo_5_-_mix_shapis_movistar_arena_chile_instrumental.wav
+2025-08-14 14:20:28,987 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/grupo_5_-_mix_shapis_movistar_arena_chile_vocals.wav
+2025-08-14 14:20:28,987 - INFO - ✓ Separación completada exitosamente para: grupo_5_-_mix_shapis_movistar_arena_chile.mp3
+2025-08-14 14:20:29,025 - INFO - ✓ Archivo movido a backup: grupo_5_-_mix_shapis_movistar_arena_chile.mp3
+2025-08-14 14:20:29,025 - INFO - 
+--- Procesando archivo 11/75 ---
+2025-08-14 14:20:29,025 - INFO - Procesando: aprendere_-_corazon_serrano_video_clip_oficial.mp3
+2025-08-14 14:20:29,026 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:20:29,026 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/aprendere_-_corazon_serrano_video_clip_oficial.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:20:29,026 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:20:29,026 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:20:29,026 - DEBUG - Running in CPU mode
+2025-08-14 14:20:29,026 - DEBUG - Reading model settings...
+2025-08-14 14:20:29,043 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:20:29,045 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:20:29,045 - DEBUG - Loading model...
+2025-08-14 14:20:29,088 - INFO - Running inference...
+2025-08-14 14:20:34,633 - INFO - Demixing...
+2025-08-14 14:22:45,304 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.1107594966888428
+2025-08-14 14:22:45,305 - DEBUG - The result was normalized.
+2025-08-14 14:22:47,137 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:22:47,137 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.1238915920257568
+2025-08-14 14:22:47,137 - DEBUG - The result was normalized.
+2025-08-14 14:22:47,150 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:22:47,157 - DEBUG - Normalization Set True: Mixture - Max:1.0964796543121338
+2025-08-14 14:22:47,166 - INFO - Saving Instrumental stem...
+2025-08-14 14:22:47,282 - INFO - Saving Vocals stem...
+2025-08-14 14:22:47,437 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/aprendere_-_corazon_serrano_video_clip_oficial_instrumental.wav
+2025-08-14 14:22:47,446 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/aprendere_-_corazon_serrano_video_clip_oficial_vocals.wav
+2025-08-14 14:22:47,446 - INFO - ✓ Separación completada exitosamente para: aprendere_-_corazon_serrano_video_clip_oficial.mp3
+2025-08-14 14:22:47,503 - INFO - ✓ Archivo movido a backup: aprendere_-_corazon_serrano_video_clip_oficial.mp3
+2025-08-14 14:22:47,503 - INFO - 
+--- Procesando archivo 12/75 ---
+2025-08-14 14:22:47,505 - INFO - Procesando: tomar_para_olvidar_version_con_ernesto_pimentel.mp3
+2025-08-14 14:22:47,505 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:22:47,506 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/tomar_para_olvidar_version_con_ernesto_pimentel.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:22:47,506 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:22:47,506 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:22:47,506 - DEBUG - Running in CPU mode
+2025-08-14 14:22:47,506 - DEBUG - Reading model settings...
+2025-08-14 14:22:47,524 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:22:47,525 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:22:47,525 - DEBUG - Loading model...
+2025-08-14 14:22:47,569 - INFO - Running inference...
+2025-08-14 14:22:53,827 - INFO - Demixing...
+2025-08-14 14:25:15,729 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.3514132499694824
+2025-08-14 14:25:15,731 - DEBUG - The result was normalized.
+2025-08-14 14:25:17,905 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:25:17,905 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.198773741722107
+2025-08-14 14:25:17,905 - DEBUG - The result was normalized.
+2025-08-14 14:25:17,920 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:25:17,929 - DEBUG - Normalization Set True: Mixture - Max:1.1695353984832764
+2025-08-14 14:25:17,941 - INFO - Saving Instrumental stem...
+2025-08-14 14:25:18,073 - INFO - Saving Vocals stem...
+2025-08-14 14:25:18,255 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/tomar_para_olvidar_version_con_ernesto_pimentel_instrumental.wav
+2025-08-14 14:25:18,268 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/tomar_para_olvidar_version_con_ernesto_pimentel_vocals.wav
+2025-08-14 14:25:18,268 - INFO - ✓ Separación completada exitosamente para: tomar_para_olvidar_version_con_ernesto_pimentel.mp3
+2025-08-14 14:25:18,303 - INFO - ✓ Archivo movido a backup: tomar_para_olvidar_version_con_ernesto_pimentel.mp3
+2025-08-14 14:25:18,303 - INFO - 
+--- Procesando archivo 13/75 ---
+2025-08-14 14:25:18,303 - INFO - Procesando: tu_nombre_-_la_unica_tropical_videoclip.mp3
+2025-08-14 14:25:18,304 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:25:18,304 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/tu_nombre_-_la_unica_tropical_videoclip.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:25:18,304 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:25:18,304 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:25:18,304 - DEBUG - Running in CPU mode
+2025-08-14 14:25:18,304 - DEBUG - Reading model settings...
+2025-08-14 14:25:18,321 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:25:18,322 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:25:18,322 - DEBUG - Loading model...
+2025-08-14 14:25:18,365 - INFO - Running inference...
+2025-08-14 14:25:24,178 - INFO - Demixing...
+2025-08-14 14:27:40,512 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.3135261535644531
+2025-08-14 14:27:40,512 - DEBUG - The result was normalized.
+2025-08-14 14:27:42,522 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:27:42,522 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.279650330543518
+2025-08-14 14:27:42,522 - DEBUG - The result was normalized.
+2025-08-14 14:27:42,537 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:27:42,547 - DEBUG - Normalization Set True: Mixture - Max:1.2484394311904907
+2025-08-14 14:27:42,558 - INFO - Saving Instrumental stem...
+2025-08-14 14:27:42,695 - INFO - Saving Vocals stem...
+2025-08-14 14:27:42,868 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/tu_nombre_-_la_unica_tropical_videoclip_instrumental.wav
+2025-08-14 14:27:42,878 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/tu_nombre_-_la_unica_tropical_videoclip_vocals.wav
+2025-08-14 14:27:42,878 - INFO - ✓ Separación completada exitosamente para: tu_nombre_-_la_unica_tropical_videoclip.mp3
+2025-08-14 14:27:42,914 - INFO - ✓ Archivo movido a backup: tu_nombre_-_la_unica_tropical_videoclip.mp3
+2025-08-14 14:27:42,914 - INFO - 
+--- Procesando archivo 14/75 ---
+2025-08-14 14:27:42,915 - INFO - Procesando: perdidos_-_la_unica_tropical_ft_amy_gutierrez_26_aniversario.mp3
+2025-08-14 14:27:42,915 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:27:42,916 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/perdidos_-_la_unica_tropical_ft_amy_gutierrez_26_aniversario.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:27:42,916 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:27:42,916 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:27:42,916 - DEBUG - Running in CPU mode
+2025-08-14 14:27:42,916 - DEBUG - Reading model settings...
+2025-08-14 14:27:42,933 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:27:42,934 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:27:42,934 - DEBUG - Loading model...
+2025-08-14 14:27:42,977 - INFO - Running inference...
+2025-08-14 14:27:48,966 - INFO - Demixing...
+2025-08-14 14:30:15,210 - DEBUG - Normalization Set True: Input above threshold for clipping. Max:1.076032042503357
+2025-08-14 14:30:15,211 - DEBUG - The result was normalized.
+2025-08-14 14:30:17,338 - DEBUG - Normalization Set True: Primary source above threshold for clipping. Max:1.024999976158142
+2025-08-14 14:30:17,339 - DEBUG - Normalization Set True: Mixture above threshold for clipping. Max:1.130377173423767
+2025-08-14 14:30:17,339 - DEBUG - The result was normalized.
+2025-08-14 14:30:17,352 - DEBUG - Normalization Set True: Primary source - Max:1.0
+2025-08-14 14:30:17,361 - DEBUG - Normalization Set True: Mixture - Max:1.1028070449829102
+2025-08-14 14:30:17,371 - INFO - Saving Instrumental stem...
+2025-08-14 14:30:17,500 - INFO - Saving Vocals stem...
+2025-08-14 14:30:17,673 - INFO - ✓ Instrumental exportado en: /Users/heyner.rivas/Documents/musica/output/instrumental/perdidos_-_la_unica_tropical_ft_amy_gutierrez_26_aniversario_instrumental.wav
+2025-08-14 14:30:17,683 - INFO - ✓ Vocals exportado en: /Users/heyner.rivas/Documents/musica/output/vocals/perdidos_-_la_unica_tropical_ft_amy_gutierrez_26_aniversario_vocals.wav
+2025-08-14 14:30:17,683 - INFO - ✓ Separación completada exitosamente para: perdidos_-_la_unica_tropical_ft_amy_gutierrez_26_aniversario.mp3
+2025-08-14 14:30:17,724 - INFO - ✓ Archivo movido a backup: perdidos_-_la_unica_tropical_ft_amy_gutierrez_26_aniversario.mp3
+2025-08-14 14:30:17,724 - INFO - 
+--- Procesando archivo 15/75 ---
+2025-08-14 14:30:17,724 - INFO - Procesando: agua_marina_-_ni_perdon_ni_olvido_en_vivo.mp3
+2025-08-14 14:30:17,725 - INFO - Separando audio, esto puede tardar unos minutos...
+2025-08-14 14:30:17,725 - DEBUG - Separator instantiating with input file: /Users/heyner.rivas/Documents/musica/input/agua_marina_-_ni_perdon_ni_olvido_en_vivo.mp3, model_name: UVR-MDX-NET-Inst_Main, output_dir: None, use_cuda: False, output_format: WAV
+2025-08-14 14:30:17,725 - DEBUG - Normalization enabled, waveform will be normalized to max amplitude of 1.0 to avoid clipping.
+2025-08-14 14:30:17,725 - DEBUG - Denoising enabled, model will be run twice to reduce noise in output audio.
+2025-08-14 14:30:17,725 - DEBUG - Running in CPU mode
+2025-08-14 14:30:17,725 - DEBUG - Reading model settings...
+2025-08-14 14:30:17,742 - DEBUG - Model /tmp/audio-separator-models/UVR-MDX-NET-Inst_Main.onnx has hash 1c56ec0224f1d559c42fd6fd2a67b154 ...
+2025-08-14 14:30:17,744 - DEBUG - Set model data values: compensate = 1.025 primary_stem = Instrumental dim_f = 2048 dim_t = 256 n_fft = 5120
+2025-08-14 14:30:17,744 - DEBUG - Loading model...
+2025-08-14 14:30:17,787 - INFO - Running inference...
+2025-08-14 14:30:22,526 - INFO - Demixing...
